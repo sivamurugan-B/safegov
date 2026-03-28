@@ -1,0 +1,5001 @@
+text,department,severity
+Water leakage in pipeline,Water,Medium
+Dirty streets issue,Sanitation,High
+Road damaged badly,Roads,Low
+Sewage overflow,Sanitation,High
+Dirty streets issue,Sanitation,Medium
+Low water pressure issue,Water,Low
+Sewage overflow,Sanitation,Medium
+Road damaged badly,Roads,Low
+Low water pressure issue,Water,Low
+Road damaged badly,Roads,Medium
+Harassment in street,Safety,Low
+Street light not working,Electricity,High
+Water supply not coming,Water,Low
+Traffic congestion due to road work,Roads,Low
+Harassment in street,Safety,High
+Potholes on road,Roads,Low
+Violence happening nearby,Safety,Medium
+Water leakage in pipeline,Water,Low
+Sewage overflow,Sanitation,Medium
+Street light not working,Electricity,Low
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,High
+Sewage overflow,Sanitation,Low
+Voltage fluctuation problem,Electricity,Low
+Road damaged badly,Roads,Low
+Traffic congestion due to road work,Roads,Medium
+Potholes on road,Roads,Low
+Suspicious activity reported,Safety,Low
+Voltage fluctuation problem,Electricity,Low
+Harassment in street,Safety,High
+Violence happening nearby,Safety,Medium
+Traffic congestion due to road work,Roads,High
+Garbage not collected,Sanitation,High
+Water leakage in pipeline,Water,Low
+Sewage overflow,Sanitation,High
+Suspicious activity reported,Safety,High
+Garbage not collected,Sanitation,Low
+Harassment in street,Safety,Medium
+Suspicious activity reported,Safety,Low
+Harassment in street,Safety,Low
+Dirty streets issue,Sanitation,Low
+Suspicious activity reported,Safety,Low
+Harassment in street,Safety,High
+Violence happening nearby,Safety,High
+Violence happening nearby,Safety,High
+Suspicious activity reported,Safety,Low
+Water supply not coming,Water,Medium
+Traffic congestion due to road work,Roads,Low
+Street light not working,Electricity,High
+Garbage not collected,Sanitation,Medium
+Potholes on road,Roads,Low
+Harassment in street,Safety,Low
+Water supply not coming,Water,High
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,Medium
+Low water pressure issue,Water,Low
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,High
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Water leakage in pipeline,Water,High
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,Low
+Water leakage in pipeline,Water,High
+Violence happening nearby,Safety,Low
+Power outage in area,Electricity,Medium
+Potholes on road,Roads,Low
+Garbage not collected,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Street light not working,Electricity,Medium
+Water leakage in pipeline,Water,High
+Garbage not collected,Sanitation,Medium
+Water supply not coming,Water,Medium
+Traffic congestion due to road work,Roads,Low
+Voltage fluctuation problem,Electricity,Low
+Dirty streets issue,Sanitation,Low
+Power outage in area,Electricity,High
+Traffic congestion due to road work,Roads,High
+Traffic congestion due to road work,Roads,High
+Sewage overflow,Sanitation,Medium
+Harassment in street,Safety,High
+Street light not working,Electricity,Medium
+Street light not working,Electricity,High
+Power outage in area,Electricity,High
+Potholes on road,Roads,Low
+Voltage fluctuation problem,Electricity,High
+Voltage fluctuation problem,Electricity,Low
+Road damaged badly,Roads,High
+Suspicious activity reported,Safety,Medium
+Low water pressure issue,Water,Medium
+Harassment in street,Safety,Low
+Street light not working,Electricity,Medium
+Water supply not coming,Water,Low
+Potholes on road,Roads,Low
+Street light not working,Electricity,High
+Sewage overflow,Sanitation,High
+Dirty streets issue,Sanitation,Medium
+Dirty streets issue,Sanitation,High
+Harassment in street,Safety,Medium
+Power outage in area,Electricity,Low
+Traffic congestion due to road work,Roads,Low
+Potholes on road,Roads,High
+Water supply not coming,Water,High
+Water leakage in pipeline,Water,Low
+Harassment in street,Safety,Low
+Water supply not coming,Water,Low
+Traffic congestion due to road work,Roads,Medium
+Potholes on road,Roads,Low
+Water supply not coming,Water,High
+Dirty streets issue,Sanitation,High
+Water supply not coming,Water,Medium
+Water leakage in pipeline,Water,High
+Sewage overflow,Sanitation,Medium
+Water supply not coming,Water,Medium
+Potholes on road,Roads,Low
+Potholes on road,Roads,High
+Violence happening nearby,Safety,High
+Power outage in area,Electricity,Low
+Suspicious activity reported,Safety,High
+Violence happening nearby,Safety,Low
+Power outage in area,Electricity,High
+Power outage in area,Electricity,Medium
+Violence happening nearby,Safety,Medium
+Street light not working,Electricity,Medium
+Road damaged badly,Roads,High
+Low water pressure issue,Water,Low
+Water supply not coming,Water,Medium
+Water supply not coming,Water,Medium
+Sewage overflow,Sanitation,High
+Water leakage in pipeline,Water,High
+Voltage fluctuation problem,Electricity,High
+Potholes on road,Roads,High
+Dirty streets issue,Sanitation,High
+Water leakage in pipeline,Water,Medium
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,Low
+Low water pressure issue,Water,Medium
+Harassment in street,Safety,Medium
+Road damaged badly,Roads,Medium
+Road damaged badly,Roads,Low
+Water supply not coming,Water,Medium
+Dirty streets issue,Sanitation,Medium
+Water supply not coming,Water,Medium
+Dirty streets issue,Sanitation,High
+Road damaged badly,Roads,Medium
+Violence happening nearby,Safety,Low
+Harassment in street,Safety,Low
+Traffic congestion due to road work,Roads,Medium
+Road damaged badly,Roads,High
+Road damaged badly,Roads,Medium
+Sewage overflow,Sanitation,Low
+Power outage in area,Electricity,High
+Violence happening nearby,Safety,Low
+Street light not working,Electricity,Low
+Harassment in street,Safety,Low
+Street light not working,Electricity,Medium
+Power outage in area,Electricity,Low
+Voltage fluctuation problem,Electricity,Low
+Traffic congestion due to road work,Roads,High
+Water leakage in pipeline,Water,High
+Suspicious activity reported,Safety,High
+Violence happening nearby,Safety,High
+Garbage not collected,Sanitation,High
+Water supply not coming,Water,Medium
+Violence happening nearby,Safety,Medium
+Dirty streets issue,Sanitation,High
+Low water pressure issue,Water,High
+Road damaged badly,Roads,High
+Road damaged badly,Roads,High
+Power outage in area,Electricity,Low
+Traffic congestion due to road work,Roads,High
+Harassment in street,Safety,Low
+Garbage not collected,Sanitation,Medium
+Road damaged badly,Roads,High
+Traffic congestion due to road work,Roads,Medium
+Dirty streets issue,Sanitation,Medium
+Voltage fluctuation problem,Electricity,High
+Street light not working,Electricity,Medium
+Potholes on road,Roads,Low
+Voltage fluctuation problem,Electricity,Low
+Sewage overflow,Sanitation,High
+Low water pressure issue,Water,High
+Water leakage in pipeline,Water,Medium
+Suspicious activity reported,Safety,High
+Street light not working,Electricity,High
+Potholes on road,Roads,Medium
+Sewage overflow,Sanitation,Medium
+Water supply not coming,Water,High
+Power outage in area,Electricity,High
+Water leakage in pipeline,Water,Medium
+Voltage fluctuation problem,Electricity,Low
+Dirty streets issue,Sanitation,High
+Dirty streets issue,Sanitation,Medium
+Low water pressure issue,Water,High
+Street light not working,Electricity,Low
+Traffic congestion due to road work,Roads,Low
+Dirty streets issue,Sanitation,Medium
+Voltage fluctuation problem,Electricity,High
+Garbage not collected,Sanitation,Medium
+Potholes on road,Roads,High
+Road damaged badly,Roads,High
+Water supply not coming,Water,High
+Voltage fluctuation problem,Electricity,High
+Garbage not collected,Sanitation,Low
+Water supply not coming,Water,Low
+Suspicious activity reported,Safety,Low
+Power outage in area,Electricity,Low
+Violence happening nearby,Safety,High
+Power outage in area,Electricity,High
+Water leakage in pipeline,Water,High
+Street light not working,Electricity,High
+Street light not working,Electricity,High
+Dirty streets issue,Sanitation,Medium
+Sewage overflow,Sanitation,Low
+Violence happening nearby,Safety,High
+Violence happening nearby,Safety,Low
+Water leakage in pipeline,Water,High
+Road damaged badly,Roads,Medium
+Dirty streets issue,Sanitation,Medium
+Harassment in street,Safety,Low
+Potholes on road,Roads,Low
+Street light not working,Electricity,Low
+Low water pressure issue,Water,High
+Road damaged badly,Roads,Medium
+Suspicious activity reported,Safety,High
+Dirty streets issue,Sanitation,High
+Water supply not coming,Water,High
+Sewage overflow,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Sewage overflow,Sanitation,Low
+Voltage fluctuation problem,Electricity,High
+Traffic congestion due to road work,Roads,High
+Low water pressure issue,Water,Low
+Harassment in street,Safety,High
+Water leakage in pipeline,Water,Medium
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,High
+Water supply not coming,Water,High
+Suspicious activity reported,Safety,Low
+Traffic congestion due to road work,Roads,High
+Street light not working,Electricity,High
+Water leakage in pipeline,Water,Medium
+Traffic congestion due to road work,Roads,Medium
+Dirty streets issue,Sanitation,Low
+Sewage overflow,Sanitation,High
+Potholes on road,Roads,Low
+Garbage not collected,Sanitation,High
+Harassment in street,Safety,Low
+Power outage in area,Electricity,High
+Street light not working,Electricity,Low
+Harassment in street,Safety,Medium
+Harassment in street,Safety,Medium
+Suspicious activity reported,Safety,Medium
+Street light not working,Electricity,Medium
+Street light not working,Electricity,Low
+Power outage in area,Electricity,Low
+Garbage not collected,Sanitation,Low
+Harassment in street,Safety,Low
+Potholes on road,Roads,Medium
+Voltage fluctuation problem,Electricity,Medium
+Sewage overflow,Sanitation,High
+Voltage fluctuation problem,Electricity,High
+Water leakage in pipeline,Water,Low
+Street light not working,Electricity,High
+Garbage not collected,Sanitation,High
+Dirty streets issue,Sanitation,High
+Water leakage in pipeline,Water,Medium
+Water leakage in pipeline,Water,Medium
+Power outage in area,Electricity,Low
+Water supply not coming,Water,High
+Street light not working,Electricity,High
+Suspicious activity reported,Safety,Medium
+Low water pressure issue,Water,Low
+Voltage fluctuation problem,Electricity,Medium
+Harassment in street,Safety,Medium
+Road damaged badly,Roads,Low
+Sewage overflow,Sanitation,Low
+Power outage in area,Electricity,Medium
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,High
+Water supply not coming,Water,Medium
+Violence happening nearby,Safety,Medium
+Garbage not collected,Sanitation,Low
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,Medium
+Dirty streets issue,Sanitation,Low
+Suspicious activity reported,Safety,Medium
+Dirty streets issue,Sanitation,Low
+Sewage overflow,Sanitation,Medium
+Water leakage in pipeline,Water,High
+Road damaged badly,Roads,Low
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,Low
+Potholes on road,Roads,Low
+Water leakage in pipeline,Water,Medium
+Sewage overflow,Sanitation,Low
+Garbage not collected,Sanitation,Medium
+Harassment in street,Safety,High
+Street light not working,Electricity,High
+Violence happening nearby,Safety,High
+Traffic congestion due to road work,Roads,High
+Water leakage in pipeline,Water,High
+Power outage in area,Electricity,Medium
+Dirty streets issue,Sanitation,Low
+Garbage not collected,Sanitation,High
+Street light not working,Electricity,Medium
+Potholes on road,Roads,Low
+Low water pressure issue,Water,High
+Road damaged badly,Roads,High
+Sewage overflow,Sanitation,Medium
+Suspicious activity reported,Safety,High
+Road damaged badly,Roads,High
+Traffic congestion due to road work,Roads,Low
+Harassment in street,Safety,Low
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,Low
+Sewage overflow,Sanitation,Low
+Potholes on road,Roads,High
+Sewage overflow,Sanitation,Medium
+Road damaged badly,Roads,Medium
+Dirty streets issue,Sanitation,High
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,High
+Dirty streets issue,Sanitation,High
+Water leakage in pipeline,Water,Low
+Water leakage in pipeline,Water,Low
+Suspicious activity reported,Safety,High
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,Medium
+Power outage in area,Electricity,Low
+Voltage fluctuation problem,Electricity,High
+Dirty streets issue,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Power outage in area,Electricity,Medium
+Dirty streets issue,Sanitation,Medium
+Garbage not collected,Sanitation,High
+Voltage fluctuation problem,Electricity,Medium
+Low water pressure issue,Water,Medium
+Street light not working,Electricity,Medium
+Suspicious activity reported,Safety,High
+Water leakage in pipeline,Water,Low
+Traffic congestion due to road work,Roads,Low
+Potholes on road,Roads,Medium
+Dirty streets issue,Sanitation,High
+Suspicious activity reported,Safety,Medium
+Road damaged badly,Roads,High
+Road damaged badly,Roads,High
+Low water pressure issue,Water,Low
+Street light not working,Electricity,High
+Dirty streets issue,Sanitation,Low
+Harassment in street,Safety,High
+Suspicious activity reported,Safety,Medium
+Voltage fluctuation problem,Electricity,Medium
+Voltage fluctuation problem,Electricity,Low
+Road damaged badly,Roads,Medium
+Suspicious activity reported,Safety,Low
+Traffic congestion due to road work,Roads,High
+Water supply not coming,Water,High
+Traffic congestion due to road work,Roads,Low
+Garbage not collected,Sanitation,Low
+Road damaged badly,Roads,Medium
+Potholes on road,Roads,Medium
+Dirty streets issue,Sanitation,Low
+Violence happening nearby,Safety,Medium
+Harassment in street,Safety,High
+Sewage overflow,Sanitation,Medium
+Potholes on road,Roads,Low
+Dirty streets issue,Sanitation,Low
+Violence happening nearby,Safety,High
+Garbage not collected,Sanitation,Medium
+Potholes on road,Roads,Medium
+Road damaged badly,Roads,Medium
+Harassment in street,Safety,High
+Voltage fluctuation problem,Electricity,High
+Water leakage in pipeline,Water,Medium
+Street light not working,Electricity,High
+Harassment in street,Safety,Low
+Power outage in area,Electricity,High
+Potholes on road,Roads,Medium
+Traffic congestion due to road work,Roads,Medium
+Garbage not collected,Sanitation,Medium
+Water supply not coming,Water,High
+Power outage in area,Electricity,Medium
+Sewage overflow,Sanitation,Low
+Dirty streets issue,Sanitation,Medium
+Potholes on road,Roads,Medium
+Low water pressure issue,Water,Medium
+Garbage not collected,Sanitation,Low
+Road damaged badly,Roads,High
+Voltage fluctuation problem,Electricity,Medium
+Harassment in street,Safety,Low
+Water leakage in pipeline,Water,Medium
+Street light not working,Electricity,Medium
+Garbage not collected,Sanitation,Low
+Dirty streets issue,Sanitation,Medium
+Harassment in street,Safety,Low
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,Low
+Suspicious activity reported,Safety,Medium
+Voltage fluctuation problem,Electricity,Medium
+Harassment in street,Safety,Medium
+Traffic congestion due to road work,Roads,High
+Garbage not collected,Sanitation,High
+Water leakage in pipeline,Water,High
+Water supply not coming,Water,High
+Street light not working,Electricity,Low
+Potholes on road,Roads,Low
+Power outage in area,Electricity,Medium
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,High
+Water supply not coming,Water,High
+Water leakage in pipeline,Water,High
+Violence happening nearby,Safety,Medium
+Garbage not collected,Sanitation,Low
+Low water pressure issue,Water,Low
+Suspicious activity reported,Safety,High
+Water leakage in pipeline,Water,Medium
+Voltage fluctuation problem,Electricity,High
+Low water pressure issue,Water,Medium
+Harassment in street,Safety,Low
+Power outage in area,Electricity,Low
+Harassment in street,Safety,Low
+Water leakage in pipeline,Water,Low
+Power outage in area,Electricity,High
+Suspicious activity reported,Safety,Low
+Water leakage in pipeline,Water,Low
+Violence happening nearby,Safety,High
+Street light not working,Electricity,Medium
+Potholes on road,Roads,Medium
+Sewage overflow,Sanitation,Medium
+Traffic congestion due to road work,Roads,High
+Low water pressure issue,Water,High
+Voltage fluctuation problem,Electricity,Medium
+Water supply not coming,Water,Medium
+Harassment in street,Safety,High
+Harassment in street,Safety,Medium
+Low water pressure issue,Water,Low
+Low water pressure issue,Water,Medium
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,Low
+Road damaged badly,Roads,Medium
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,High
+Road damaged badly,Roads,Low
+Violence happening nearby,Safety,High
+Violence happening nearby,Safety,Medium
+Water supply not coming,Water,High
+Suspicious activity reported,Safety,Low
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,Low
+Power outage in area,Electricity,High
+Voltage fluctuation problem,Electricity,Medium
+Harassment in street,Safety,High
+Potholes on road,Roads,Low
+Water supply not coming,Water,Low
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,Low
+Traffic congestion due to road work,Roads,Low
+Garbage not collected,Sanitation,Low
+Water supply not coming,Water,Medium
+Power outage in area,Electricity,Medium
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,Medium
+Dirty streets issue,Sanitation,Low
+Dirty streets issue,Sanitation,High
+Garbage not collected,Sanitation,High
+Voltage fluctuation problem,Electricity,Low
+Water leakage in pipeline,Water,Low
+Sewage overflow,Sanitation,Low
+Water supply not coming,Water,Medium
+Violence happening nearby,Safety,Medium
+Water supply not coming,Water,Medium
+Potholes on road,Roads,Low
+Power outage in area,Electricity,High
+Sewage overflow,Sanitation,Low
+Potholes on road,Roads,Medium
+Harassment in street,Safety,High
+Suspicious activity reported,Safety,High
+Street light not working,Electricity,Low
+Low water pressure issue,Water,High
+Potholes on road,Roads,High
+Violence happening nearby,Safety,Medium
+Garbage not collected,Sanitation,Medium
+Suspicious activity reported,Safety,Medium
+Street light not working,Electricity,Medium
+Garbage not collected,Sanitation,Low
+Power outage in area,Electricity,Medium
+Power outage in area,Electricity,Medium
+Dirty streets issue,Sanitation,High
+Potholes on road,Roads,Low
+Low water pressure issue,Water,High
+Harassment in street,Safety,Medium
+Dirty streets issue,Sanitation,Medium
+Power outage in area,Electricity,High
+Suspicious activity reported,Safety,Low
+Low water pressure issue,Water,Medium
+Traffic congestion due to road work,Roads,Medium
+Garbage not collected,Sanitation,High
+Garbage not collected,Sanitation,High
+Low water pressure issue,Water,Medium
+Harassment in street,Safety,Low
+Water leakage in pipeline,Water,Medium
+Violence happening nearby,Safety,High
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,Low
+Road damaged badly,Roads,High
+Dirty streets issue,Sanitation,High
+Sewage overflow,Sanitation,High
+Violence happening nearby,Safety,High
+Road damaged badly,Roads,High
+Water leakage in pipeline,Water,Low
+Harassment in street,Safety,Low
+Road damaged badly,Roads,Low
+Harassment in street,Safety,Low
+Street light not working,Electricity,High
+Water supply not coming,Water,High
+Water leakage in pipeline,Water,Medium
+Harassment in street,Safety,Low
+Street light not working,Electricity,Low
+Potholes on road,Roads,Medium
+Suspicious activity reported,Safety,Medium
+Low water pressure issue,Water,Low
+Potholes on road,Roads,High
+Power outage in area,Electricity,Medium
+Low water pressure issue,Water,High
+Sewage overflow,Sanitation,Low
+Potholes on road,Roads,Medium
+Power outage in area,Electricity,High
+Road damaged badly,Roads,Medium
+Dirty streets issue,Sanitation,Medium
+Water supply not coming,Water,Low
+Suspicious activity reported,Safety,Medium
+Traffic congestion due to road work,Roads,Low
+Water supply not coming,Water,High
+Violence happening nearby,Safety,High
+Potholes on road,Roads,Low
+Sewage overflow,Sanitation,Low
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Potholes on road,Roads,High
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Potholes on road,Roads,High
+Street light not working,Electricity,High
+Potholes on road,Roads,Low
+Water supply not coming,Water,High
+Water supply not coming,Water,High
+Voltage fluctuation problem,Electricity,Medium
+Traffic congestion due to road work,Roads,High
+Power outage in area,Electricity,Low
+Voltage fluctuation problem,Electricity,High
+Road damaged badly,Roads,Low
+Low water pressure issue,Water,Low
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,High
+Potholes on road,Roads,Low
+Voltage fluctuation problem,Electricity,Medium
+Water leakage in pipeline,Water,Low
+Potholes on road,Roads,Low
+Water leakage in pipeline,Water,High
+Road damaged badly,Roads,Medium
+Harassment in street,Safety,High
+Street light not working,Electricity,High
+Potholes on road,Roads,Medium
+Street light not working,Electricity,Low
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,Low
+Street light not working,Electricity,High
+Road damaged badly,Roads,High
+Suspicious activity reported,Safety,Medium
+Street light not working,Electricity,High
+Sewage overflow,Sanitation,Medium
+Violence happening nearby,Safety,Low
+Sewage overflow,Sanitation,High
+Low water pressure issue,Water,Low
+Suspicious activity reported,Safety,High
+Harassment in street,Safety,Medium
+Water leakage in pipeline,Water,Medium
+Suspicious activity reported,Safety,Medium
+Water leakage in pipeline,Water,High
+Water supply not coming,Water,Low
+Dirty streets issue,Sanitation,Medium
+Power outage in area,Electricity,Low
+Dirty streets issue,Sanitation,Low
+Suspicious activity reported,Safety,Medium
+Low water pressure issue,Water,Medium
+Voltage fluctuation problem,Electricity,High
+Low water pressure issue,Water,High
+Water leakage in pipeline,Water,Low
+Harassment in street,Safety,Low
+Harassment in street,Safety,Medium
+Potholes on road,Roads,Low
+Sewage overflow,Sanitation,Low
+Potholes on road,Roads,Low
+Garbage not collected,Sanitation,High
+Traffic congestion due to road work,Roads,High
+Low water pressure issue,Water,High
+Low water pressure issue,Water,Low
+Water leakage in pipeline,Water,High
+Potholes on road,Roads,Low
+Power outage in area,Electricity,Medium
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,High
+Power outage in area,Electricity,Low
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,Medium
+Traffic congestion due to road work,Roads,Medium
+Street light not working,Electricity,High
+Road damaged badly,Roads,Low
+Sewage overflow,Sanitation,Medium
+Water leakage in pipeline,Water,High
+Street light not working,Electricity,Low
+Violence happening nearby,Safety,Low
+Potholes on road,Roads,Low
+Dirty streets issue,Sanitation,Medium
+Water supply not coming,Water,Low
+Water leakage in pipeline,Water,Low
+Power outage in area,Electricity,Medium
+Traffic congestion due to road work,Roads,Low
+Dirty streets issue,Sanitation,Medium
+Harassment in street,Safety,Low
+Traffic congestion due to road work,Roads,Medium
+Violence happening nearby,Safety,High
+Voltage fluctuation problem,Electricity,Medium
+Potholes on road,Roads,High
+Potholes on road,Roads,Low
+Traffic congestion due to road work,Roads,High
+Voltage fluctuation problem,Electricity,Medium
+Low water pressure issue,Water,Medium
+Water supply not coming,Water,Medium
+Power outage in area,Electricity,Low
+Potholes on road,Roads,High
+Harassment in street,Safety,High
+Voltage fluctuation problem,Electricity,Low
+Potholes on road,Roads,High
+Low water pressure issue,Water,Medium
+Water leakage in pipeline,Water,Medium
+Water leakage in pipeline,Water,High
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,High
+Potholes on road,Roads,Medium
+Dirty streets issue,Sanitation,Medium
+Potholes on road,Roads,Low
+Sewage overflow,Sanitation,High
+Traffic congestion due to road work,Roads,Low
+Potholes on road,Roads,Medium
+Harassment in street,Safety,Low
+Street light not working,Electricity,High
+Garbage not collected,Sanitation,High
+Road damaged badly,Roads,High
+Harassment in street,Safety,High
+Traffic congestion due to road work,Roads,High
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,Medium
+Water supply not coming,Water,High
+Sewage overflow,Sanitation,Medium
+Low water pressure issue,Water,High
+Violence happening nearby,Safety,High
+Traffic congestion due to road work,Roads,High
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,High
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,Low
+Power outage in area,Electricity,Low
+Voltage fluctuation problem,Electricity,Medium
+Harassment in street,Safety,Medium
+Garbage not collected,Sanitation,Low
+Water supply not coming,Water,High
+Street light not working,Electricity,Medium
+Traffic congestion due to road work,Roads,High
+Voltage fluctuation problem,Electricity,High
+Violence happening nearby,Safety,Medium
+Harassment in street,Safety,Low
+Power outage in area,Electricity,Medium
+Traffic congestion due to road work,Roads,High
+Water leakage in pipeline,Water,Low
+Low water pressure issue,Water,Medium
+Road damaged badly,Roads,Medium
+Harassment in street,Safety,Medium
+Sewage overflow,Sanitation,Medium
+Dirty streets issue,Sanitation,Medium
+Sewage overflow,Sanitation,High
+Garbage not collected,Sanitation,High
+Water leakage in pipeline,Water,Medium
+Harassment in street,Safety,Low
+Suspicious activity reported,Safety,High
+Road damaged badly,Roads,High
+Water supply not coming,Water,Low
+Road damaged badly,Roads,Medium
+Road damaged badly,Roads,Low
+Voltage fluctuation problem,Electricity,Low
+Water leakage in pipeline,Water,Low
+Voltage fluctuation problem,Electricity,High
+Garbage not collected,Sanitation,High
+Water supply not coming,Water,High
+Street light not working,Electricity,Medium
+Street light not working,Electricity,Medium
+Water leakage in pipeline,Water,High
+Road damaged badly,Roads,High
+Power outage in area,Electricity,High
+Water leakage in pipeline,Water,High
+Power outage in area,Electricity,Medium
+Violence happening nearby,Safety,Low
+Dirty streets issue,Sanitation,Medium
+Dirty streets issue,Sanitation,High
+Power outage in area,Electricity,Medium
+Water leakage in pipeline,Water,High
+Water leakage in pipeline,Water,Medium
+Sewage overflow,Sanitation,Low
+Road damaged badly,Roads,Medium
+Sewage overflow,Sanitation,Medium
+Street light not working,Electricity,High
+Dirty streets issue,Sanitation,High
+Street light not working,Electricity,High
+Water leakage in pipeline,Water,High
+Traffic congestion due to road work,Roads,Low
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,High
+Harassment in street,Safety,Low
+Power outage in area,Electricity,Medium
+Harassment in street,Safety,High
+Street light not working,Electricity,Medium
+Violence happening nearby,Safety,High
+Road damaged badly,Roads,Low
+Traffic congestion due to road work,Roads,Low
+Harassment in street,Safety,Low
+Low water pressure issue,Water,High
+Suspicious activity reported,Safety,Medium
+Sewage overflow,Sanitation,Low
+Garbage not collected,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Road damaged badly,Roads,High
+Water leakage in pipeline,Water,High
+Power outage in area,Electricity,Medium
+Potholes on road,Roads,Low
+Potholes on road,Roads,Low
+Harassment in street,Safety,Medium
+Suspicious activity reported,Safety,Low
+Harassment in street,Safety,High
+Water leakage in pipeline,Water,Low
+Violence happening nearby,Safety,Medium
+Harassment in street,Safety,Low
+Low water pressure issue,Water,High
+Power outage in area,Electricity,Low
+Road damaged badly,Roads,Medium
+Road damaged badly,Roads,High
+Harassment in street,Safety,Medium
+Harassment in street,Safety,Medium
+Potholes on road,Roads,Medium
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,Low
+Sewage overflow,Sanitation,Low
+Garbage not collected,Sanitation,Medium
+Garbage not collected,Sanitation,Low
+Sewage overflow,Sanitation,Medium
+Sewage overflow,Sanitation,Medium
+Violence happening nearby,Safety,Medium
+Suspicious activity reported,Safety,Medium
+Harassment in street,Safety,High
+Violence happening nearby,Safety,Low
+Road damaged badly,Roads,Medium
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,Medium
+Sewage overflow,Sanitation,High
+Suspicious activity reported,Safety,Medium
+Potholes on road,Roads,Medium
+Sewage overflow,Sanitation,High
+Water leakage in pipeline,Water,Medium
+Low water pressure issue,Water,Low
+Harassment in street,Safety,Medium
+Water supply not coming,Water,Low
+Voltage fluctuation problem,Electricity,Low
+Street light not working,Electricity,Low
+Potholes on road,Roads,High
+Low water pressure issue,Water,High
+Potholes on road,Roads,High
+Low water pressure issue,Water,High
+Garbage not collected,Sanitation,High
+Potholes on road,Roads,High
+Garbage not collected,Sanitation,High
+Harassment in street,Safety,High
+Traffic congestion due to road work,Roads,Low
+Power outage in area,Electricity,Low
+Power outage in area,Electricity,Medium
+Traffic congestion due to road work,Roads,Low
+Dirty streets issue,Sanitation,High
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,Low
+Harassment in street,Safety,High
+Sewage overflow,Sanitation,Medium
+Voltage fluctuation problem,Electricity,High
+Water leakage in pipeline,Water,Low
+Low water pressure issue,Water,Medium
+Dirty streets issue,Sanitation,High
+Water supply not coming,Water,Low
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Water leakage in pipeline,Water,Medium
+Street light not working,Electricity,High
+Water supply not coming,Water,Medium
+Suspicious activity reported,Safety,Medium
+Potholes on road,Roads,Medium
+Harassment in street,Safety,High
+Potholes on road,Roads,High
+Low water pressure issue,Water,High
+Voltage fluctuation problem,Electricity,Low
+Water leakage in pipeline,Water,Low
+Traffic congestion due to road work,Roads,High
+Violence happening nearby,Safety,High
+Voltage fluctuation problem,Electricity,High
+Garbage not collected,Sanitation,Low
+Power outage in area,Electricity,Low
+Dirty streets issue,Sanitation,Medium
+Road damaged badly,Roads,Medium
+Dirty streets issue,Sanitation,Medium
+Dirty streets issue,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Medium
+Power outage in area,Electricity,Low
+Potholes on road,Roads,High
+Suspicious activity reported,Safety,Low
+Harassment in street,Safety,Medium
+Suspicious activity reported,Safety,High
+Power outage in area,Electricity,High
+Water supply not coming,Water,High
+Voltage fluctuation problem,Electricity,High
+Traffic congestion due to road work,Roads,Low
+Suspicious activity reported,Safety,Low
+Power outage in area,Electricity,Medium
+Voltage fluctuation problem,Electricity,Low
+Suspicious activity reported,Safety,High
+Dirty streets issue,Sanitation,Medium
+Violence happening nearby,Safety,Low
+Potholes on road,Roads,Medium
+Harassment in street,Safety,High
+Water leakage in pipeline,Water,Low
+Voltage fluctuation problem,Electricity,High
+Voltage fluctuation problem,Electricity,High
+Power outage in area,Electricity,Medium
+Violence happening nearby,Safety,Low
+Power outage in area,Electricity,High
+Street light not working,Electricity,High
+Road damaged badly,Roads,Low
+Power outage in area,Electricity,Low
+Suspicious activity reported,Safety,Medium
+Water leakage in pipeline,Water,High
+Potholes on road,Roads,High
+Garbage not collected,Sanitation,Low
+Garbage not collected,Sanitation,High
+Water supply not coming,Water,Low
+Sewage overflow,Sanitation,Medium
+Voltage fluctuation problem,Electricity,High
+Power outage in area,Electricity,High
+Low water pressure issue,Water,High
+Dirty streets issue,Sanitation,Low
+Road damaged badly,Roads,High
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,Medium
+Suspicious activity reported,Safety,Medium
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,Low
+Potholes on road,Roads,Medium
+Potholes on road,Roads,Medium
+Garbage not collected,Sanitation,Low
+Suspicious activity reported,Safety,Medium
+Suspicious activity reported,Safety,Low
+Potholes on road,Roads,Medium
+Harassment in street,Safety,Medium
+Road damaged badly,Roads,High
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,High
+Water supply not coming,Water,Medium
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,High
+Violence happening nearby,Safety,Low
+Road damaged badly,Roads,Low
+Street light not working,Electricity,High
+Sewage overflow,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,Medium
+Low water pressure issue,Water,Low
+Road damaged badly,Roads,Low
+Power outage in area,Electricity,High
+Sewage overflow,Sanitation,Low
+Traffic congestion due to road work,Roads,Medium
+Traffic congestion due to road work,Roads,Low
+Street light not working,Electricity,Medium
+Road damaged badly,Roads,High
+Garbage not collected,Sanitation,High
+Power outage in area,Electricity,Low
+Dirty streets issue,Sanitation,Medium
+Violence happening nearby,Safety,Medium
+Voltage fluctuation problem,Electricity,Medium
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,Medium
+Street light not working,Electricity,High
+Street light not working,Electricity,Low
+Voltage fluctuation problem,Electricity,Medium
+Garbage not collected,Sanitation,High
+Traffic congestion due to road work,Roads,High
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,Medium
+Violence happening nearby,Safety,High
+Power outage in area,Electricity,High
+Harassment in street,Safety,Medium
+Water supply not coming,Water,Medium
+Garbage not collected,Sanitation,High
+Voltage fluctuation problem,Electricity,Medium
+Street light not working,Electricity,Medium
+Harassment in street,Safety,Medium
+Sewage overflow,Sanitation,Low
+Water leakage in pipeline,Water,High
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,Low
+Road damaged badly,Roads,High
+Violence happening nearby,Safety,Low
+Street light not working,Electricity,Medium
+Dirty streets issue,Sanitation,High
+Dirty streets issue,Sanitation,Medium
+Low water pressure issue,Water,Medium
+Power outage in area,Electricity,Low
+Street light not working,Electricity,High
+Garbage not collected,Sanitation,Medium
+Traffic congestion due to road work,Roads,High
+Water supply not coming,Water,Low
+Street light not working,Electricity,Low
+Street light not working,Electricity,High
+Road damaged badly,Roads,Low
+Traffic congestion due to road work,Roads,Medium
+Potholes on road,Roads,Medium
+Water leakage in pipeline,Water,Medium
+Violence happening nearby,Safety,Medium
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,High
+Water supply not coming,Water,Medium
+Potholes on road,Roads,High
+Dirty streets issue,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Potholes on road,Roads,Low
+Power outage in area,Electricity,High
+Dirty streets issue,Sanitation,Medium
+Power outage in area,Electricity,High
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,High
+Harassment in street,Safety,Medium
+Road damaged badly,Roads,Low
+Harassment in street,Safety,Medium
+Harassment in street,Safety,Medium
+Traffic congestion due to road work,Roads,High
+Low water pressure issue,Water,High
+Violence happening nearby,Safety,High
+Low water pressure issue,Water,Medium
+Traffic congestion due to road work,Roads,Medium
+Traffic congestion due to road work,Roads,High
+Violence happening nearby,Safety,Low
+Garbage not collected,Sanitation,Medium
+Road damaged badly,Roads,High
+Traffic congestion due to road work,Roads,Low
+Potholes on road,Roads,Low
+Power outage in area,Electricity,Medium
+Sewage overflow,Sanitation,Medium
+Violence happening nearby,Safety,High
+Power outage in area,Electricity,Low
+Garbage not collected,Sanitation,High
+Water leakage in pipeline,Water,High
+Power outage in area,Electricity,Medium
+Harassment in street,Safety,Medium
+Road damaged badly,Roads,High
+Voltage fluctuation problem,Electricity,Low
+Garbage not collected,Sanitation,Low
+Low water pressure issue,Water,High
+Street light not working,Electricity,High
+Water leakage in pipeline,Water,Medium
+Sewage overflow,Sanitation,High
+Road damaged badly,Roads,Medium
+Traffic congestion due to road work,Roads,Low
+Harassment in street,Safety,Medium
+Suspicious activity reported,Safety,High
+Water supply not coming,Water,High
+Power outage in area,Electricity,Medium
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,High
+Potholes on road,Roads,High
+Power outage in area,Electricity,Medium
+Water supply not coming,Water,High
+Suspicious activity reported,Safety,Low
+Low water pressure issue,Water,Medium
+Garbage not collected,Sanitation,High
+Street light not working,Electricity,Low
+Traffic congestion due to road work,Roads,Low
+Garbage not collected,Sanitation,Low
+Potholes on road,Roads,Medium
+Harassment in street,Safety,Medium
+Violence happening nearby,Safety,High
+Low water pressure issue,Water,High
+Dirty streets issue,Sanitation,Low
+Dirty streets issue,Sanitation,High
+Power outage in area,Electricity,Low
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,Low
+Suspicious activity reported,Safety,High
+Harassment in street,Safety,Medium
+Water supply not coming,Water,Medium
+Street light not working,Electricity,Medium
+Harassment in street,Safety,Low
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,Low
+Sewage overflow,Sanitation,High
+Water leakage in pipeline,Water,Medium
+Low water pressure issue,Water,Low
+Sewage overflow,Sanitation,High
+Potholes on road,Roads,High
+Violence happening nearby,Safety,High
+Violence happening nearby,Safety,Medium
+Water leakage in pipeline,Water,High
+Dirty streets issue,Sanitation,High
+Potholes on road,Roads,High
+Dirty streets issue,Sanitation,Low
+Water leakage in pipeline,Water,Medium
+Power outage in area,Electricity,High
+Potholes on road,Roads,High
+Street light not working,Electricity,High
+Traffic congestion due to road work,Roads,Low
+Voltage fluctuation problem,Electricity,High
+Street light not working,Electricity,Medium
+Dirty streets issue,Sanitation,High
+Power outage in area,Electricity,Low
+Low water pressure issue,Water,High
+Low water pressure issue,Water,High
+Potholes on road,Roads,Medium
+Traffic congestion due to road work,Roads,Low
+Traffic congestion due to road work,Roads,High
+Water leakage in pipeline,Water,Low
+Traffic congestion due to road work,Roads,Medium
+Traffic congestion due to road work,Roads,High
+Garbage not collected,Sanitation,Medium
+Dirty streets issue,Sanitation,High
+Harassment in street,Safety,High
+Water supply not coming,Water,Medium
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,High
+Violence happening nearby,Safety,Low
+Potholes on road,Roads,High
+Power outage in area,Electricity,Low
+Potholes on road,Roads,High
+Sewage overflow,Sanitation,High
+Traffic congestion due to road work,Roads,Low
+Violence happening nearby,Safety,Low
+Garbage not collected,Sanitation,Medium
+Potholes on road,Roads,Low
+Garbage not collected,Sanitation,Low
+Sewage overflow,Sanitation,High
+Low water pressure issue,Water,High
+Violence happening nearby,Safety,Low
+Potholes on road,Roads,High
+Low water pressure issue,Water,Low
+Garbage not collected,Sanitation,Low
+Traffic congestion due to road work,Roads,Low
+Dirty streets issue,Sanitation,Low
+Voltage fluctuation problem,Electricity,Low
+Water leakage in pipeline,Water,Medium
+Water supply not coming,Water,Medium
+Road damaged badly,Roads,Medium
+Low water pressure issue,Water,Medium
+Voltage fluctuation problem,Electricity,Medium
+Suspicious activity reported,Safety,High
+Water supply not coming,Water,Medium
+Potholes on road,Roads,Low
+Sewage overflow,Sanitation,High
+Harassment in street,Safety,High
+Water supply not coming,Water,Low
+Low water pressure issue,Water,Medium
+Water supply not coming,Water,Medium
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,Low
+Harassment in street,Safety,High
+Voltage fluctuation problem,Electricity,Medium
+Garbage not collected,Sanitation,Low
+Potholes on road,Roads,Low
+Road damaged badly,Roads,Medium
+Voltage fluctuation problem,Electricity,High
+Traffic congestion due to road work,Roads,High
+Traffic congestion due to road work,Roads,Medium
+Street light not working,Electricity,Medium
+Power outage in area,Electricity,Low
+Violence happening nearby,Safety,High
+Road damaged badly,Roads,Low
+Water supply not coming,Water,High
+Water supply not coming,Water,High
+Road damaged badly,Roads,Low
+Street light not working,Electricity,Low
+Violence happening nearby,Safety,Low
+Water leakage in pipeline,Water,Low
+Harassment in street,Safety,Medium
+Traffic congestion due to road work,Roads,Low
+Harassment in street,Safety,High
+Voltage fluctuation problem,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Road damaged badly,Roads,High
+Dirty streets issue,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,High
+Suspicious activity reported,Safety,High
+Suspicious activity reported,Safety,High
+Road damaged badly,Roads,Low
+Sewage overflow,Sanitation,Medium
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,High
+Traffic congestion due to road work,Roads,Low
+Road damaged badly,Roads,Medium
+Power outage in area,Electricity,Medium
+Traffic congestion due to road work,Roads,Low
+Power outage in area,Electricity,High
+Traffic congestion due to road work,Roads,Low
+Sewage overflow,Sanitation,Medium
+Power outage in area,Electricity,Medium
+Road damaged badly,Roads,Low
+Low water pressure issue,Water,Low
+Power outage in area,Electricity,Low
+Suspicious activity reported,Safety,Medium
+Street light not working,Electricity,Low
+Voltage fluctuation problem,Electricity,High
+Traffic congestion due to road work,Roads,High
+Suspicious activity reported,Safety,Medium
+Traffic congestion due to road work,Roads,Low
+Water leakage in pipeline,Water,High
+Water supply not coming,Water,Medium
+Suspicious activity reported,Safety,High
+Road damaged badly,Roads,High
+Violence happening nearby,Safety,High
+Water leakage in pipeline,Water,Medium
+Water supply not coming,Water,Medium
+Sewage overflow,Sanitation,High
+Voltage fluctuation problem,Electricity,High
+Dirty streets issue,Sanitation,Medium
+Suspicious activity reported,Safety,Low
+Dirty streets issue,Sanitation,Low
+Harassment in street,Safety,Medium
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,High
+Low water pressure issue,Water,High
+Water leakage in pipeline,Water,Medium
+Traffic congestion due to road work,Roads,Medium
+Violence happening nearby,Safety,Low
+Road damaged badly,Roads,Low
+Potholes on road,Roads,High
+Harassment in street,Safety,Medium
+Water supply not coming,Water,Medium
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Suspicious activity reported,Safety,High
+Suspicious activity reported,Safety,Low
+Water supply not coming,Water,Medium
+Harassment in street,Safety,Low
+Water leakage in pipeline,Water,Low
+Voltage fluctuation problem,Electricity,High
+Traffic congestion due to road work,Roads,Low
+Water supply not coming,Water,Low
+Water leakage in pipeline,Water,Low
+Garbage not collected,Sanitation,High
+Traffic congestion due to road work,Roads,Medium
+Power outage in area,Electricity,High
+Sewage overflow,Sanitation,Low
+Street light not working,Electricity,Low
+Voltage fluctuation problem,Electricity,High
+Street light not working,Electricity,Medium
+Potholes on road,Roads,Low
+Power outage in area,Electricity,High
+Garbage not collected,Sanitation,Low
+Voltage fluctuation problem,Electricity,High
+Road damaged badly,Roads,High
+Power outage in area,Electricity,High
+Water leakage in pipeline,Water,Low
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,Medium
+Street light not working,Electricity,High
+Street light not working,Electricity,Low
+Harassment in street,Safety,High
+Suspicious activity reported,Safety,Low
+Low water pressure issue,Water,High
+Suspicious activity reported,Safety,High
+Water supply not coming,Water,High
+Power outage in area,Electricity,Low
+Violence happening nearby,Safety,Medium
+Sewage overflow,Sanitation,Low
+Harassment in street,Safety,Low
+Low water pressure issue,Water,Low
+Potholes on road,Roads,Low
+Street light not working,Electricity,Medium
+Traffic congestion due to road work,Roads,High
+Power outage in area,Electricity,Medium
+Street light not working,Electricity,Low
+Violence happening nearby,Safety,Low
+Harassment in street,Safety,Medium
+Street light not working,Electricity,Medium
+Street light not working,Electricity,High
+Power outage in area,Electricity,High
+Power outage in area,Electricity,High
+Water leakage in pipeline,Water,Low
+Harassment in street,Safety,High
+Violence happening nearby,Safety,Medium
+Sewage overflow,Sanitation,Low
+Voltage fluctuation problem,Electricity,Medium
+Street light not working,Electricity,High
+Power outage in area,Electricity,High
+Power outage in area,Electricity,High
+Dirty streets issue,Sanitation,Medium
+Water supply not coming,Water,Low
+Water leakage in pipeline,Water,Low
+Potholes on road,Roads,Medium
+Voltage fluctuation problem,Electricity,Low
+Road damaged badly,Roads,High
+Violence happening nearby,Safety,Medium
+Power outage in area,Electricity,Low
+Low water pressure issue,Water,Medium
+Sewage overflow,Sanitation,Medium
+Suspicious activity reported,Safety,High
+Harassment in street,Safety,Low
+Sewage overflow,Sanitation,High
+Violence happening nearby,Safety,Medium
+Power outage in area,Electricity,Medium
+Road damaged badly,Roads,High
+Suspicious activity reported,Safety,High
+Low water pressure issue,Water,Medium
+Suspicious activity reported,Safety,Low
+Water leakage in pipeline,Water,High
+Violence happening nearby,Safety,Medium
+Street light not working,Electricity,High
+Water supply not coming,Water,Low
+Water leakage in pipeline,Water,Low
+Suspicious activity reported,Safety,Low
+Sewage overflow,Sanitation,High
+Low water pressure issue,Water,High
+Power outage in area,Electricity,High
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,Medium
+Traffic congestion due to road work,Roads,High
+Potholes on road,Roads,Low
+Street light not working,Electricity,High
+Water supply not coming,Water,Low
+Street light not working,Electricity,Low
+Low water pressure issue,Water,Medium
+Low water pressure issue,Water,Low
+Street light not working,Electricity,Low
+Potholes on road,Roads,Medium
+Traffic congestion due to road work,Roads,High
+Violence happening nearby,Safety,Low
+Water leakage in pipeline,Water,Low
+Water leakage in pipeline,Water,Medium
+Water supply not coming,Water,Low
+Sewage overflow,Sanitation,High
+Traffic congestion due to road work,Roads,Low
+Low water pressure issue,Water,High
+Water supply not coming,Water,Low
+Street light not working,Electricity,Medium
+Voltage fluctuation problem,Electricity,Low
+Street light not working,Electricity,Low
+Sewage overflow,Sanitation,High
+Water leakage in pipeline,Water,Medium
+Water supply not coming,Water,Low
+Sewage overflow,Sanitation,Medium
+Street light not working,Electricity,High
+Garbage not collected,Sanitation,Medium
+Traffic congestion due to road work,Roads,Low
+Sewage overflow,Sanitation,Medium
+Water leakage in pipeline,Water,Low
+Traffic congestion due to road work,Roads,Medium
+Street light not working,Electricity,Low
+Suspicious activity reported,Safety,Medium
+Harassment in street,Safety,Low
+Sewage overflow,Sanitation,Medium
+Water supply not coming,Water,Low
+Garbage not collected,Sanitation,Medium
+Water supply not coming,Water,Low
+Power outage in area,Electricity,High
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,Medium
+Road damaged badly,Roads,High
+Garbage not collected,Sanitation,Low
+Power outage in area,Electricity,High
+Road damaged badly,Roads,Low
+Power outage in area,Electricity,Medium
+Violence happening nearby,Safety,Low
+Potholes on road,Roads,Low
+Suspicious activity reported,Safety,Medium
+Dirty streets issue,Sanitation,Medium
+Low water pressure issue,Water,Medium
+Power outage in area,Electricity,Low
+Traffic congestion due to road work,Roads,Medium
+Suspicious activity reported,Safety,Medium
+Low water pressure issue,Water,Low
+Potholes on road,Roads,Medium
+Low water pressure issue,Water,Low
+Road damaged badly,Roads,High
+Dirty streets issue,Sanitation,Medium
+Potholes on road,Roads,High
+Harassment in street,Safety,Low
+Violence happening nearby,Safety,Medium
+Voltage fluctuation problem,Electricity,Medium
+Water supply not coming,Water,Low
+Dirty streets issue,Sanitation,Medium
+Dirty streets issue,Sanitation,Medium
+Harassment in street,Safety,Low
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,High
+Violence happening nearby,Safety,Low
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,High
+Dirty streets issue,Sanitation,Low
+Road damaged badly,Roads,Low
+Road damaged badly,Roads,Medium
+Violence happening nearby,Safety,High
+Traffic congestion due to road work,Roads,Medium
+Potholes on road,Roads,Low
+Sewage overflow,Sanitation,High
+Potholes on road,Roads,Medium
+Street light not working,Electricity,Low
+Street light not working,Electricity,Medium
+Voltage fluctuation problem,Electricity,High
+Road damaged badly,Roads,Medium
+Street light not working,Electricity,Low
+Street light not working,Electricity,High
+Power outage in area,Electricity,Medium
+Traffic congestion due to road work,Roads,Medium
+Sewage overflow,Sanitation,Low
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,Low
+Water supply not coming,Water,Low
+Harassment in street,Safety,Low
+Dirty streets issue,Sanitation,Medium
+Potholes on road,Roads,Medium
+Street light not working,Electricity,Low
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,Low
+Sewage overflow,Sanitation,High
+Potholes on road,Roads,Medium
+Power outage in area,Electricity,High
+Water supply not coming,Water,Medium
+Power outage in area,Electricity,Medium
+Water supply not coming,Water,High
+Street light not working,Electricity,High
+Low water pressure issue,Water,Low
+Low water pressure issue,Water,Low
+Street light not working,Electricity,High
+Garbage not collected,Sanitation,Low
+Garbage not collected,Sanitation,Low
+Garbage not collected,Sanitation,Low
+Water supply not coming,Water,High
+Street light not working,Electricity,Medium
+Potholes on road,Roads,Medium
+Potholes on road,Roads,Low
+Power outage in area,Electricity,Medium
+Street light not working,Electricity,Low
+Traffic congestion due to road work,Roads,Low
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,Low
+Suspicious activity reported,Safety,High
+Violence happening nearby,Safety,Low
+Sewage overflow,Sanitation,Medium
+Street light not working,Electricity,High
+Traffic congestion due to road work,Roads,Medium
+Potholes on road,Roads,Low
+Traffic congestion due to road work,Roads,Low
+Voltage fluctuation problem,Electricity,High
+Road damaged badly,Roads,Low
+Voltage fluctuation problem,Electricity,Low
+Voltage fluctuation problem,Electricity,Low
+Suspicious activity reported,Safety,Low
+Violence happening nearby,Safety,Low
+Traffic congestion due to road work,Roads,Medium
+Road damaged badly,Roads,Low
+Potholes on road,Roads,Medium
+Harassment in street,Safety,Low
+Power outage in area,Electricity,Low
+Power outage in area,Electricity,High
+Power outage in area,Electricity,Medium
+Sewage overflow,Sanitation,Medium
+Water supply not coming,Water,High
+Suspicious activity reported,Safety,Medium
+Suspicious activity reported,Safety,High
+Water leakage in pipeline,Water,High
+Violence happening nearby,Safety,Medium
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,Medium
+Potholes on road,Roads,Low
+Voltage fluctuation problem,Electricity,Medium
+Violence happening nearby,Safety,Low
+Garbage not collected,Sanitation,Low
+Low water pressure issue,Water,Medium
+Garbage not collected,Sanitation,Medium
+Traffic congestion due to road work,Roads,High
+Potholes on road,Roads,High
+Water leakage in pipeline,Water,Medium
+Traffic congestion due to road work,Roads,High
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,Low
+Water supply not coming,Water,Low
+Harassment in street,Safety,Medium
+Voltage fluctuation problem,Electricity,Low
+Garbage not collected,Sanitation,Low
+Low water pressure issue,Water,High
+Violence happening nearby,Safety,Low
+Power outage in area,Electricity,High
+Voltage fluctuation problem,Electricity,Low
+Sewage overflow,Sanitation,Low
+Sewage overflow,Sanitation,Low
+Potholes on road,Roads,Medium
+Low water pressure issue,Water,High
+Garbage not collected,Sanitation,High
+Power outage in area,Electricity,High
+Violence happening nearby,Safety,High
+Voltage fluctuation problem,Electricity,Medium
+Violence happening nearby,Safety,High
+Power outage in area,Electricity,High
+Potholes on road,Roads,Low
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Street light not working,Electricity,High
+Road damaged badly,Roads,High
+Traffic congestion due to road work,Roads,Medium
+Low water pressure issue,Water,High
+Potholes on road,Roads,Medium
+Garbage not collected,Sanitation,Medium
+Violence happening nearby,Safety,Low
+Harassment in street,Safety,Low
+Water leakage in pipeline,Water,Medium
+Harassment in street,Safety,Medium
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,Medium
+Suspicious activity reported,Safety,Medium
+Low water pressure issue,Water,Medium
+Violence happening nearby,Safety,High
+Harassment in street,Safety,Medium
+Water supply not coming,Water,Low
+Sewage overflow,Sanitation,Medium
+Road damaged badly,Roads,Medium
+Water leakage in pipeline,Water,Low
+Potholes on road,Roads,Medium
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,Medium
+Violence happening nearby,Safety,Low
+Suspicious activity reported,Safety,Medium
+Dirty streets issue,Sanitation,High
+Dirty streets issue,Sanitation,Low
+Low water pressure issue,Water,Low
+Suspicious activity reported,Safety,High
+Sewage overflow,Sanitation,Low
+Street light not working,Electricity,Low
+Water supply not coming,Water,Medium
+Street light not working,Electricity,Low
+Suspicious activity reported,Safety,Low
+Dirty streets issue,Sanitation,Low
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,High
+Harassment in street,Safety,High
+Street light not working,Electricity,High
+Traffic congestion due to road work,Roads,Low
+Suspicious activity reported,Safety,High
+Sewage overflow,Sanitation,Low
+Water supply not coming,Water,Low
+Low water pressure issue,Water,Medium
+Suspicious activity reported,Safety,Medium
+Voltage fluctuation problem,Electricity,Low
+Road damaged badly,Roads,Medium
+Traffic congestion due to road work,Roads,Low
+Power outage in area,Electricity,Low
+Garbage not collected,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Low
+Violence happening nearby,Safety,High
+Water leakage in pipeline,Water,Low
+Voltage fluctuation problem,Electricity,Medium
+Garbage not collected,Sanitation,Low
+Traffic congestion due to road work,Roads,High
+Violence happening nearby,Safety,High
+Harassment in street,Safety,Medium
+Violence happening nearby,Safety,High
+Street light not working,Electricity,High
+Sewage overflow,Sanitation,High
+Road damaged badly,Roads,Medium
+Suspicious activity reported,Safety,Low
+Dirty streets issue,Sanitation,Low
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,Medium
+Power outage in area,Electricity,Medium
+Potholes on road,Roads,High
+Street light not working,Electricity,Low
+Garbage not collected,Sanitation,Medium
+Dirty streets issue,Sanitation,Low
+Street light not working,Electricity,High
+Street light not working,Electricity,Low
+Potholes on road,Roads,High
+Voltage fluctuation problem,Electricity,High
+Sewage overflow,Sanitation,Low
+Power outage in area,Electricity,Low
+Traffic congestion due to road work,Roads,High
+Road damaged badly,Roads,High
+Garbage not collected,Sanitation,High
+Low water pressure issue,Water,High
+Water leakage in pipeline,Water,High
+Low water pressure issue,Water,Low
+Traffic congestion due to road work,Roads,High
+Street light not working,Electricity,Medium
+Suspicious activity reported,Safety,Medium
+Road damaged badly,Roads,Medium
+Suspicious activity reported,Safety,Medium
+Water supply not coming,Water,Medium
+Harassment in street,Safety,High
+Sewage overflow,Sanitation,Medium
+Violence happening nearby,Safety,Low
+Harassment in street,Safety,Medium
+Potholes on road,Roads,Medium
+Violence happening nearby,Safety,Medium
+Traffic congestion due to road work,Roads,High
+Dirty streets issue,Sanitation,Low
+Suspicious activity reported,Safety,High
+Traffic congestion due to road work,Roads,Medium
+Dirty streets issue,Sanitation,Medium
+Water supply not coming,Water,Low
+Sewage overflow,Sanitation,Medium
+Potholes on road,Roads,Medium
+Low water pressure issue,Water,Medium
+Voltage fluctuation problem,Electricity,Low
+Violence happening nearby,Safety,Low
+Road damaged badly,Roads,High
+Traffic congestion due to road work,Roads,Medium
+Street light not working,Electricity,High
+Road damaged badly,Roads,Low
+Harassment in street,Safety,Low
+Violence happening nearby,Safety,Medium
+Traffic congestion due to road work,Roads,Low
+Suspicious activity reported,Safety,Low
+Potholes on road,Roads,Low
+Power outage in area,Electricity,Low
+Harassment in street,Safety,Medium
+Suspicious activity reported,Safety,High
+Water leakage in pipeline,Water,Low
+Low water pressure issue,Water,Low
+Low water pressure issue,Water,Medium
+Sewage overflow,Sanitation,High
+Garbage not collected,Sanitation,High
+Street light not working,Electricity,Medium
+Harassment in street,Safety,High
+Harassment in street,Safety,Low
+Harassment in street,Safety,High
+Garbage not collected,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Voltage fluctuation problem,Electricity,High
+Power outage in area,Electricity,Medium
+Low water pressure issue,Water,Low
+Water leakage in pipeline,Water,High
+Voltage fluctuation problem,Electricity,Medium
+Suspicious activity reported,Safety,Medium
+Dirty streets issue,Sanitation,High
+Water leakage in pipeline,Water,High
+Power outage in area,Electricity,Medium
+Potholes on road,Roads,Medium
+Garbage not collected,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Traffic congestion due to road work,Roads,Medium
+Street light not working,Electricity,Low
+Power outage in area,Electricity,Low
+Water leakage in pipeline,Water,Low
+Garbage not collected,Sanitation,Medium
+Potholes on road,Roads,Medium
+Dirty streets issue,Sanitation,Medium
+Harassment in street,Safety,Low
+Road damaged badly,Roads,High
+Harassment in street,Safety,High
+Garbage not collected,Sanitation,High
+Dirty streets issue,Sanitation,Medium
+Violence happening nearby,Safety,Low
+Violence happening nearby,Safety,Medium
+Dirty streets issue,Sanitation,Medium
+Road damaged badly,Roads,Low
+Garbage not collected,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,Low
+Harassment in street,Safety,Low
+Potholes on road,Roads,Medium
+Dirty streets issue,Sanitation,Low
+Harassment in street,Safety,High
+Potholes on road,Roads,High
+Sewage overflow,Sanitation,Medium
+Road damaged badly,Roads,Low
+Voltage fluctuation problem,Electricity,Low
+Road damaged badly,Roads,Low
+Low water pressure issue,Water,Low
+Traffic congestion due to road work,Roads,High
+Sewage overflow,Sanitation,Medium
+Garbage not collected,Sanitation,High
+Suspicious activity reported,Safety,Low
+Potholes on road,Roads,High
+Low water pressure issue,Water,Medium
+Potholes on road,Roads,Low
+Water leakage in pipeline,Water,Low
+Harassment in street,Safety,Low
+Power outage in area,Electricity,Medium
+Street light not working,Electricity,High
+Voltage fluctuation problem,Electricity,Medium
+Violence happening nearby,Safety,High
+Harassment in street,Safety,High
+Dirty streets issue,Sanitation,High
+Water supply not coming,Water,Low
+Sewage overflow,Sanitation,Low
+Garbage not collected,Sanitation,Low
+Harassment in street,Safety,Medium
+Voltage fluctuation problem,Electricity,Medium
+Water leakage in pipeline,Water,High
+Water supply not coming,Water,Low
+Garbage not collected,Sanitation,High
+Potholes on road,Roads,Medium
+Potholes on road,Roads,Low
+Low water pressure issue,Water,Medium
+Suspicious activity reported,Safety,Low
+Harassment in street,Safety,High
+Harassment in street,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Garbage not collected,Sanitation,Low
+Potholes on road,Roads,Low
+Street light not working,Electricity,Medium
+Street light not working,Electricity,Medium
+Road damaged badly,Roads,Low
+Potholes on road,Roads,High
+Garbage not collected,Sanitation,Medium
+Suspicious activity reported,Safety,High
+Potholes on road,Roads,High
+Low water pressure issue,Water,High
+Low water pressure issue,Water,Medium
+Sewage overflow,Sanitation,Medium
+Traffic congestion due to road work,Roads,Low
+Dirty streets issue,Sanitation,Low
+Low water pressure issue,Water,High
+Traffic congestion due to road work,Roads,Low
+Dirty streets issue,Sanitation,Low
+Dirty streets issue,Sanitation,Low
+Traffic congestion due to road work,Roads,Low
+Harassment in street,Safety,Low
+Power outage in area,Electricity,High
+Water leakage in pipeline,Water,High
+Traffic congestion due to road work,Roads,High
+Harassment in street,Safety,Low
+Power outage in area,Electricity,High
+Water supply not coming,Water,High
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,High
+Suspicious activity reported,Safety,Low
+Voltage fluctuation problem,Electricity,Low
+Traffic congestion due to road work,Roads,Low
+Harassment in street,Safety,Medium
+Street light not working,Electricity,High
+Water supply not coming,Water,Low
+Water leakage in pipeline,Water,Low
+Voltage fluctuation problem,Electricity,High
+Street light not working,Electricity,Low
+Garbage not collected,Sanitation,High
+Harassment in street,Safety,High
+Water supply not coming,Water,Medium
+Water supply not coming,Water,High
+Water supply not coming,Water,Medium
+Dirty streets issue,Sanitation,Medium
+Dirty streets issue,Sanitation,Low
+Harassment in street,Safety,High
+Traffic congestion due to road work,Roads,Low
+Power outage in area,Electricity,Medium
+Violence happening nearby,Safety,High
+Harassment in street,Safety,Medium
+Voltage fluctuation problem,Electricity,High
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,Medium
+Traffic congestion due to road work,Roads,High
+Road damaged badly,Roads,High
+Suspicious activity reported,Safety,Medium
+Road damaged badly,Roads,High
+Traffic congestion due to road work,Roads,Low
+Road damaged badly,Roads,High
+Traffic congestion due to road work,Roads,High
+Harassment in street,Safety,Low
+Violence happening nearby,Safety,Medium
+Low water pressure issue,Water,High
+Potholes on road,Roads,High
+Low water pressure issue,Water,High
+Low water pressure issue,Water,High
+Dirty streets issue,Sanitation,Low
+Low water pressure issue,Water,Low
+Power outage in area,Electricity,Low
+Traffic congestion due to road work,Roads,High
+Road damaged badly,Roads,Low
+Violence happening nearby,Safety,High
+Voltage fluctuation problem,Electricity,High
+Water supply not coming,Water,High
+Potholes on road,Roads,Medium
+Power outage in area,Electricity,Medium
+Power outage in area,Electricity,Low
+Garbage not collected,Sanitation,Medium
+Traffic congestion due to road work,Roads,High
+Potholes on road,Roads,Low
+Potholes on road,Roads,Medium
+Traffic congestion due to road work,Roads,Low
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,High
+Suspicious activity reported,Safety,Medium
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Potholes on road,Roads,High
+Low water pressure issue,Water,Medium
+Garbage not collected,Sanitation,High
+Potholes on road,Roads,High
+Voltage fluctuation problem,Electricity,Low
+Road damaged badly,Roads,Medium
+Low water pressure issue,Water,High
+Street light not working,Electricity,Low
+Sewage overflow,Sanitation,Low
+Harassment in street,Safety,Low
+Potholes on road,Roads,Medium
+Power outage in area,Electricity,High
+Water leakage in pipeline,Water,High
+Voltage fluctuation problem,Electricity,High
+Potholes on road,Roads,High
+Violence happening nearby,Safety,High
+Suspicious activity reported,Safety,High
+Harassment in street,Safety,Low
+Street light not working,Electricity,High
+Street light not working,Electricity,Low
+Traffic congestion due to road work,Roads,Medium
+Street light not working,Electricity,Medium
+Road damaged badly,Roads,Medium
+Low water pressure issue,Water,High
+Power outage in area,Electricity,Low
+Water supply not coming,Water,High
+Harassment in street,Safety,Medium
+Water supply not coming,Water,High
+Potholes on road,Roads,High
+Low water pressure issue,Water,Low
+Power outage in area,Electricity,High
+Traffic congestion due to road work,Roads,Low
+Power outage in area,Electricity,Low
+Potholes on road,Roads,Low
+Low water pressure issue,Water,Low
+Water supply not coming,Water,High
+Low water pressure issue,Water,Low
+Low water pressure issue,Water,High
+Low water pressure issue,Water,High
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,Medium
+Road damaged badly,Roads,High
+Sewage overflow,Sanitation,High
+Garbage not collected,Sanitation,High
+Road damaged badly,Roads,Low
+Power outage in area,Electricity,Low
+Garbage not collected,Sanitation,High
+Street light not working,Electricity,Low
+Power outage in area,Electricity,Low
+Harassment in street,Safety,Medium
+Water leakage in pipeline,Water,High
+Potholes on road,Roads,High
+Harassment in street,Safety,Medium
+Potholes on road,Roads,High
+Power outage in area,Electricity,High
+Violence happening nearby,Safety,High
+Water leakage in pipeline,Water,High
+Violence happening nearby,Safety,High
+Water leakage in pipeline,Water,Low
+Suspicious activity reported,Safety,Low
+Water leakage in pipeline,Water,Medium
+Voltage fluctuation problem,Electricity,Low
+Low water pressure issue,Water,Medium
+Street light not working,Electricity,Low
+Sewage overflow,Sanitation,Medium
+Garbage not collected,Sanitation,High
+Suspicious activity reported,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Traffic congestion due to road work,Roads,High
+Traffic congestion due to road work,Roads,High
+Water leakage in pipeline,Water,High
+Suspicious activity reported,Safety,Medium
+Water leakage in pipeline,Water,High
+Harassment in street,Safety,Medium
+Water leakage in pipeline,Water,High
+Street light not working,Electricity,Low
+Dirty streets issue,Sanitation,Medium
+Potholes on road,Roads,High
+Garbage not collected,Sanitation,Medium
+Suspicious activity reported,Safety,Medium
+Potholes on road,Roads,Low
+Sewage overflow,Sanitation,High
+Street light not working,Electricity,High
+Garbage not collected,Sanitation,Low
+Low water pressure issue,Water,High
+Garbage not collected,Sanitation,Medium
+Harassment in street,Safety,Low
+Voltage fluctuation problem,Electricity,Low
+Sewage overflow,Sanitation,High
+Violence happening nearby,Safety,High
+Low water pressure issue,Water,Medium
+Voltage fluctuation problem,Electricity,High
+Suspicious activity reported,Safety,High
+Garbage not collected,Sanitation,Medium
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,High
+Road damaged badly,Roads,High
+Water supply not coming,Water,High
+Dirty streets issue,Sanitation,High
+Power outage in area,Electricity,Medium
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,Medium
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Low
+Sewage overflow,Sanitation,Medium
+Power outage in area,Electricity,Low
+Water supply not coming,Water,Low
+Suspicious activity reported,Safety,Low
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,High
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,Low
+Violence happening nearby,Safety,High
+Suspicious activity reported,Safety,Low
+Power outage in area,Electricity,High
+Power outage in area,Electricity,High
+Violence happening nearby,Safety,High
+Voltage fluctuation problem,Electricity,High
+Voltage fluctuation problem,Electricity,Medium
+Sewage overflow,Sanitation,High
+Voltage fluctuation problem,Electricity,High
+Street light not working,Electricity,Low
+Suspicious activity reported,Safety,Low
+Traffic congestion due to road work,Roads,Low
+Harassment in street,Safety,High
+Street light not working,Electricity,High
+Water leakage in pipeline,Water,High
+Water leakage in pipeline,Water,Medium
+Potholes on road,Roads,Medium
+Low water pressure issue,Water,Medium
+Violence happening nearby,Safety,High
+Potholes on road,Roads,Low
+Harassment in street,Safety,High
+Low water pressure issue,Water,Low
+Power outage in area,Electricity,Medium
+Water leakage in pipeline,Water,Medium
+Power outage in area,Electricity,High
+Water supply not coming,Water,Low
+Water leakage in pipeline,Water,High
+Suspicious activity reported,Safety,Low
+Harassment in street,Safety,Low
+Suspicious activity reported,Safety,High
+Low water pressure issue,Water,High
+Power outage in area,Electricity,Low
+Water supply not coming,Water,Low
+Suspicious activity reported,Safety,Medium
+Suspicious activity reported,Safety,Medium
+Voltage fluctuation problem,Electricity,High
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,Medium
+Suspicious activity reported,Safety,High
+Violence happening nearby,Safety,Low
+Dirty streets issue,Sanitation,Low
+Water supply not coming,Water,Low
+Voltage fluctuation problem,Electricity,High
+Voltage fluctuation problem,Electricity,High
+Water leakage in pipeline,Water,Low
+Power outage in area,Electricity,Medium
+Low water pressure issue,Water,Low
+Potholes on road,Roads,Low
+Potholes on road,Roads,Low
+Water supply not coming,Water,High
+Voltage fluctuation problem,Electricity,Medium
+Voltage fluctuation problem,Electricity,Medium
+Suspicious activity reported,Safety,Low
+Potholes on road,Roads,Medium
+Dirty streets issue,Sanitation,Medium
+Water leakage in pipeline,Water,High
+Garbage not collected,Sanitation,High
+Harassment in street,Safety,High
+Harassment in street,Safety,Medium
+Water supply not coming,Water,High
+Potholes on road,Roads,Medium
+Violence happening nearby,Safety,Medium
+Harassment in street,Safety,Medium
+Potholes on road,Roads,Low
+Water supply not coming,Water,Low
+Water supply not coming,Water,Medium
+Traffic congestion due to road work,Roads,High
+Traffic congestion due to road work,Roads,Low
+Potholes on road,Roads,High
+Potholes on road,Roads,Low
+Dirty streets issue,Sanitation,High
+Suspicious activity reported,Safety,Low
+Traffic congestion due to road work,Roads,Low
+Dirty streets issue,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Low
+Street light not working,Electricity,High
+Violence happening nearby,Safety,Medium
+Power outage in area,Electricity,Low
+Dirty streets issue,Sanitation,Low
+Street light not working,Electricity,High
+Road damaged badly,Roads,Low
+Violence happening nearby,Safety,Low
+Road damaged badly,Roads,High
+Voltage fluctuation problem,Electricity,Low
+Voltage fluctuation problem,Electricity,High
+Traffic congestion due to road work,Roads,High
+Violence happening nearby,Safety,Medium
+Road damaged badly,Roads,Medium
+Harassment in street,Safety,High
+Harassment in street,Safety,High
+Garbage not collected,Sanitation,Medium
+Traffic congestion due to road work,Roads,High
+Suspicious activity reported,Safety,Medium
+Low water pressure issue,Water,Low
+Garbage not collected,Sanitation,Low
+Voltage fluctuation problem,Electricity,High
+Power outage in area,Electricity,Low
+Road damaged badly,Roads,Low
+Suspicious activity reported,Safety,Medium
+Harassment in street,Safety,Low
+Road damaged badly,Roads,Low
+Sewage overflow,Sanitation,Low
+Voltage fluctuation problem,Electricity,Medium
+Harassment in street,Safety,Low
+Water supply not coming,Water,Medium
+Water supply not coming,Water,High
+Street light not working,Electricity,Low
+Dirty streets issue,Sanitation,Low
+Street light not working,Electricity,Medium
+Potholes on road,Roads,Low
+Voltage fluctuation problem,Electricity,Medium
+Traffic congestion due to road work,Roads,High
+Dirty streets issue,Sanitation,Medium
+Dirty streets issue,Sanitation,Medium
+Suspicious activity reported,Safety,Medium
+Violence happening nearby,Safety,Low
+Harassment in street,Safety,Medium
+Water leakage in pipeline,Water,Medium
+Voltage fluctuation problem,Electricity,Low
+Traffic congestion due to road work,Roads,Medium
+Dirty streets issue,Sanitation,Medium
+Power outage in area,Electricity,High
+Violence happening nearby,Safety,Low
+Water leakage in pipeline,Water,Low
+Power outage in area,Electricity,Low
+Garbage not collected,Sanitation,High
+Water leakage in pipeline,Water,Medium
+Low water pressure issue,Water,Medium
+Power outage in area,Electricity,Medium
+Sewage overflow,Sanitation,Low
+Water supply not coming,Water,Medium
+Dirty streets issue,Sanitation,Low
+Voltage fluctuation problem,Electricity,Medium
+Water leakage in pipeline,Water,Medium
+Road damaged badly,Roads,Medium
+Traffic congestion due to road work,Roads,Medium
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,Low
+Voltage fluctuation problem,Electricity,Medium
+Garbage not collected,Sanitation,High
+Violence happening nearby,Safety,High
+Voltage fluctuation problem,Electricity,High
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,Low
+Street light not working,Electricity,High
+Street light not working,Electricity,High
+Dirty streets issue,Sanitation,High
+Water leakage in pipeline,Water,Medium
+Dirty streets issue,Sanitation,High
+Potholes on road,Roads,Low
+Sewage overflow,Sanitation,High
+Traffic congestion due to road work,Roads,Low
+Potholes on road,Roads,High
+Dirty streets issue,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Medium
+Sewage overflow,Sanitation,High
+Violence happening nearby,Safety,Low
+Harassment in street,Safety,Low
+Traffic congestion due to road work,Roads,Low
+Water leakage in pipeline,Water,Low
+Garbage not collected,Sanitation,Low
+Dirty streets issue,Sanitation,High
+Power outage in area,Electricity,Medium
+Dirty streets issue,Sanitation,Medium
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,Medium
+Low water pressure issue,Water,Medium
+Harassment in street,Safety,Low
+Power outage in area,Electricity,Low
+Road damaged badly,Roads,Medium
+Potholes on road,Roads,Medium
+Harassment in street,Safety,Low
+Traffic congestion due to road work,Roads,High
+Potholes on road,Roads,High
+Suspicious activity reported,Safety,Low
+Water leakage in pipeline,Water,Low
+Street light not working,Electricity,Medium
+Water supply not coming,Water,Medium
+Violence happening nearby,Safety,Medium
+Road damaged badly,Roads,High
+Road damaged badly,Roads,Medium
+Low water pressure issue,Water,Low
+Potholes on road,Roads,Low
+Power outage in area,Electricity,Low
+Harassment in street,Safety,High
+Water supply not coming,Water,High
+Traffic congestion due to road work,Roads,High
+Power outage in area,Electricity,Low
+Potholes on road,Roads,Low
+Suspicious activity reported,Safety,High
+Suspicious activity reported,Safety,Medium
+Harassment in street,Safety,Low
+Traffic congestion due to road work,Roads,Low
+Low water pressure issue,Water,High
+Voltage fluctuation problem,Electricity,High
+Garbage not collected,Sanitation,Low
+Potholes on road,Roads,High
+Harassment in street,Safety,High
+Dirty streets issue,Sanitation,Low
+Water leakage in pipeline,Water,Medium
+Sewage overflow,Sanitation,High
+Potholes on road,Roads,Low
+Power outage in area,Electricity,Low
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,Low
+Garbage not collected,Sanitation,Low
+Street light not working,Electricity,High
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,High
+Harassment in street,Safety,Medium
+Street light not working,Electricity,Low
+Potholes on road,Roads,Low
+Suspicious activity reported,Safety,High
+Voltage fluctuation problem,Electricity,Low
+Harassment in street,Safety,Medium
+Power outage in area,Electricity,Low
+Water leakage in pipeline,Water,Low
+Voltage fluctuation problem,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Low water pressure issue,Water,High
+Suspicious activity reported,Safety,Medium
+Sewage overflow,Sanitation,Low
+Street light not working,Electricity,High
+Violence happening nearby,Safety,High
+Traffic congestion due to road work,Roads,Low
+Garbage not collected,Sanitation,Low
+Traffic congestion due to road work,Roads,Medium
+Street light not working,Electricity,Low
+Sewage overflow,Sanitation,Medium
+Traffic congestion due to road work,Roads,High
+Street light not working,Electricity,High
+Water leakage in pipeline,Water,Low
+Potholes on road,Roads,Low
+Potholes on road,Roads,High
+Harassment in street,Safety,High
+Violence happening nearby,Safety,Medium
+Street light not working,Electricity,Medium
+Traffic congestion due to road work,Roads,Low
+Sewage overflow,Sanitation,High
+Voltage fluctuation problem,Electricity,Medium
+Garbage not collected,Sanitation,Low
+Water leakage in pipeline,Water,Medium
+Street light not working,Electricity,Medium
+Road damaged badly,Roads,Medium
+Street light not working,Electricity,Low
+Low water pressure issue,Water,High
+Dirty streets issue,Sanitation,Low
+Voltage fluctuation problem,Electricity,Medium
+Dirty streets issue,Sanitation,High
+Water supply not coming,Water,Low
+Potholes on road,Roads,Medium
+Road damaged badly,Roads,High
+Suspicious activity reported,Safety,High
+Suspicious activity reported,Safety,Low
+Power outage in area,Electricity,High
+Water leakage in pipeline,Water,High
+Low water pressure issue,Water,Low
+Violence happening nearby,Safety,Medium
+Suspicious activity reported,Safety,Medium
+Water supply not coming,Water,High
+Traffic congestion due to road work,Roads,Low
+Harassment in street,Safety,Low
+Low water pressure issue,Water,Low
+Garbage not collected,Sanitation,Low
+Water leakage in pipeline,Water,Medium
+Street light not working,Electricity,High
+Suspicious activity reported,Safety,Medium
+Suspicious activity reported,Safety,Medium
+Street light not working,Electricity,Low
+Street light not working,Electricity,High
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,Low
+Potholes on road,Roads,High
+Power outage in area,Electricity,High
+Water supply not coming,Water,Low
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,Low
+Harassment in street,Safety,Medium
+Potholes on road,Roads,Medium
+Power outage in area,Electricity,High
+Dirty streets issue,Sanitation,High
+Potholes on road,Roads,Low
+Street light not working,Electricity,Low
+Power outage in area,Electricity,Medium
+Dirty streets issue,Sanitation,Medium
+Street light not working,Electricity,Medium
+Water supply not coming,Water,High
+Violence happening nearby,Safety,High
+Voltage fluctuation problem,Electricity,Medium
+Low water pressure issue,Water,Low
+Garbage not collected,Sanitation,Low
+Sewage overflow,Sanitation,High
+Road damaged badly,Roads,Medium
+Dirty streets issue,Sanitation,Medium
+Suspicious activity reported,Safety,High
+Traffic congestion due to road work,Roads,High
+Dirty streets issue,Sanitation,High
+Garbage not collected,Sanitation,Low
+Suspicious activity reported,Safety,High
+Road damaged badly,Roads,Medium
+Violence happening nearby,Safety,High
+Power outage in area,Electricity,Low
+Road damaged badly,Roads,Low
+Power outage in area,Electricity,Low
+Harassment in street,Safety,Medium
+Water supply not coming,Water,Medium
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,Low
+Street light not working,Electricity,High
+Sewage overflow,Sanitation,High
+Low water pressure issue,Water,Low
+Sewage overflow,Sanitation,Low
+Road damaged badly,Roads,Low
+Street light not working,Electricity,Medium
+Water leakage in pipeline,Water,High
+Water supply not coming,Water,Low
+Road damaged badly,Roads,Medium
+Traffic congestion due to road work,Roads,Low
+Suspicious activity reported,Safety,Low
+Suspicious activity reported,Safety,Medium
+Street light not working,Electricity,High
+Dirty streets issue,Sanitation,Low
+Garbage not collected,Sanitation,High
+Suspicious activity reported,Safety,Low
+Power outage in area,Electricity,Low
+Water supply not coming,Water,Low
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,Low
+Low water pressure issue,Water,Low
+Violence happening nearby,Safety,Medium
+Power outage in area,Electricity,High
+Street light not working,Electricity,Low
+Violence happening nearby,Safety,Low
+Traffic congestion due to road work,Roads,Low
+Street light not working,Electricity,Low
+Garbage not collected,Sanitation,Low
+Water leakage in pipeline,Water,Medium
+Low water pressure issue,Water,Low
+Water supply not coming,Water,Low
+Water supply not coming,Water,Low
+Low water pressure issue,Water,Low
+Traffic congestion due to road work,Roads,Low
+Sewage overflow,Sanitation,Low
+Garbage not collected,Sanitation,Low
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,High
+Dirty streets issue,Sanitation,Medium
+Power outage in area,Electricity,High
+Road damaged badly,Roads,High
+Dirty streets issue,Sanitation,Medium
+Street light not working,Electricity,Low
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,Low
+Harassment in street,Safety,Low
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,Low
+Street light not working,Electricity,Medium
+Road damaged badly,Roads,Medium
+Traffic congestion due to road work,Roads,Medium
+Road damaged badly,Roads,High
+Water leakage in pipeline,Water,High
+Suspicious activity reported,Safety,High
+Suspicious activity reported,Safety,Medium
+Low water pressure issue,Water,Low
+Road damaged badly,Roads,Low
+Violence happening nearby,Safety,Low
+Violence happening nearby,Safety,Low
+Harassment in street,Safety,Medium
+Voltage fluctuation problem,Electricity,Low
+Harassment in street,Safety,High
+Water supply not coming,Water,Low
+Water supply not coming,Water,Low
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,High
+Street light not working,Electricity,High
+Traffic congestion due to road work,Roads,Medium
+Power outage in area,Electricity,Low
+Garbage not collected,Sanitation,Low
+Traffic congestion due to road work,Roads,High
+Water supply not coming,Water,Low
+Potholes on road,Roads,Low
+Sewage overflow,Sanitation,High
+Violence happening nearby,Safety,Low
+Traffic congestion due to road work,Roads,Low
+Street light not working,Electricity,High
+Suspicious activity reported,Safety,Low
+Road damaged badly,Roads,Medium
+Water leakage in pipeline,Water,Medium
+Potholes on road,Roads,Medium
+Harassment in street,Safety,Low
+Water leakage in pipeline,Water,Low
+Harassment in street,Safety,High
+Traffic congestion due to road work,Roads,Low
+Dirty streets issue,Sanitation,High
+Sewage overflow,Sanitation,Low
+Garbage not collected,Sanitation,Low
+Violence happening nearby,Safety,Low
+Dirty streets issue,Sanitation,Medium
+Violence happening nearby,Safety,Medium
+Power outage in area,Electricity,High
+Water leakage in pipeline,Water,High
+Water supply not coming,Water,Medium
+Suspicious activity reported,Safety,Medium
+Power outage in area,Electricity,Medium
+Voltage fluctuation problem,Electricity,Medium
+Potholes on road,Roads,Medium
+Potholes on road,Roads,Medium
+Suspicious activity reported,Safety,Medium
+Road damaged badly,Roads,High
+Suspicious activity reported,Safety,Low
+Traffic congestion due to road work,Roads,High
+Low water pressure issue,Water,Medium
+Harassment in street,Safety,High
+Voltage fluctuation problem,Electricity,Low
+Water leakage in pipeline,Water,Medium
+Potholes on road,Roads,Medium
+Low water pressure issue,Water,High
+Sewage overflow,Sanitation,Medium
+Harassment in street,Safety,High
+Road damaged badly,Roads,Medium
+Street light not working,Electricity,High
+Street light not working,Electricity,High
+Road damaged badly,Roads,Medium
+Potholes on road,Roads,Medium
+Suspicious activity reported,Safety,High
+Violence happening nearby,Safety,Low
+Potholes on road,Roads,Medium
+Voltage fluctuation problem,Electricity,Medium
+Water supply not coming,Water,Medium
+Traffic congestion due to road work,Roads,Medium
+Road damaged badly,Roads,High
+Low water pressure issue,Water,Low
+Street light not working,Electricity,High
+Sewage overflow,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,High
+Harassment in street,Safety,High
+Traffic congestion due to road work,Roads,Medium
+Power outage in area,Electricity,Medium
+Sewage overflow,Sanitation,Low
+Potholes on road,Roads,Medium
+Power outage in area,Electricity,Low
+Street light not working,Electricity,Medium
+Harassment in street,Safety,High
+Garbage not collected,Sanitation,High
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,Low
+Power outage in area,Electricity,Medium
+Water supply not coming,Water,High
+Dirty streets issue,Sanitation,High
+Dirty streets issue,Sanitation,High
+Sewage overflow,Sanitation,High
+Violence happening nearby,Safety,Medium
+Suspicious activity reported,Safety,Medium
+Suspicious activity reported,Safety,Medium
+Road damaged badly,Roads,Low
+Sewage overflow,Sanitation,High
+Harassment in street,Safety,Medium
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,Low
+Water supply not coming,Water,Medium
+Low water pressure issue,Water,High
+Power outage in area,Electricity,Low
+Water supply not coming,Water,High
+Dirty streets issue,Sanitation,High
+Water supply not coming,Water,High
+Violence happening nearby,Safety,Low
+Road damaged badly,Roads,Medium
+Violence happening nearby,Safety,Low
+Suspicious activity reported,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Voltage fluctuation problem,Electricity,Medium
+Harassment in street,Safety,Low
+Voltage fluctuation problem,Electricity,Medium
+Street light not working,Electricity,Low
+Harassment in street,Safety,Medium
+Street light not working,Electricity,High
+Sewage overflow,Sanitation,Medium
+Street light not working,Electricity,Low
+Road damaged badly,Roads,High
+Harassment in street,Safety,High
+Voltage fluctuation problem,Electricity,High
+Street light not working,Electricity,Low
+Sewage overflow,Sanitation,Medium
+Potholes on road,Roads,High
+Potholes on road,Roads,Medium
+Sewage overflow,Sanitation,High
+Street light not working,Electricity,Low
+Water leakage in pipeline,Water,Medium
+Violence happening nearby,Safety,High
+Water leakage in pipeline,Water,Low
+Water leakage in pipeline,Water,Medium
+Harassment in street,Safety,Medium
+Dirty streets issue,Sanitation,Low
+Low water pressure issue,Water,Medium
+Low water pressure issue,Water,Low
+Road damaged badly,Roads,High
+Dirty streets issue,Sanitation,High
+Traffic congestion due to road work,Roads,High
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,Low
+Suspicious activity reported,Safety,Medium
+Potholes on road,Roads,Low
+Water leakage in pipeline,Water,High
+Potholes on road,Roads,High
+Power outage in area,Electricity,Medium
+Voltage fluctuation problem,Electricity,High
+Road damaged badly,Roads,High
+Suspicious activity reported,Safety,High
+Traffic congestion due to road work,Roads,Medium
+Water supply not coming,Water,Low
+Harassment in street,Safety,Medium
+Street light not working,Electricity,Medium
+Suspicious activity reported,Safety,Medium
+Street light not working,Electricity,Low
+Dirty streets issue,Sanitation,High
+Street light not working,Electricity,High
+Voltage fluctuation problem,Electricity,Medium
+Traffic congestion due to road work,Roads,High
+Sewage overflow,Sanitation,High
+Power outage in area,Electricity,High
+Harassment in street,Safety,Medium
+Sewage overflow,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,Low
+Violence happening nearby,Safety,Low
+Sewage overflow,Sanitation,Medium
+Road damaged badly,Roads,High
+Violence happening nearby,Safety,Low
+Violence happening nearby,Safety,Medium
+Voltage fluctuation problem,Electricity,High
+Water supply not coming,Water,Medium
+Suspicious activity reported,Safety,High
+Water leakage in pipeline,Water,Medium
+Water leakage in pipeline,Water,High
+Potholes on road,Roads,Medium
+Harassment in street,Safety,Medium
+Street light not working,Electricity,Medium
+Street light not working,Electricity,Low
+Low water pressure issue,Water,Low
+Water leakage in pipeline,Water,Low
+Power outage in area,Electricity,Low
+Street light not working,Electricity,High
+Suspicious activity reported,Safety,Low
+Sewage overflow,Sanitation,High
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,Medium
+Street light not working,Electricity,Medium
+Water supply not coming,Water,Low
+Dirty streets issue,Sanitation,Low
+Garbage not collected,Sanitation,Low
+Low water pressure issue,Water,Low
+Sewage overflow,Sanitation,High
+Traffic congestion due to road work,Roads,Medium
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,Medium
+Voltage fluctuation problem,Electricity,High
+Sewage overflow,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Low
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,Medium
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,High
+Voltage fluctuation problem,Electricity,High
+Voltage fluctuation problem,Electricity,High
+Garbage not collected,Sanitation,High
+Road damaged badly,Roads,Low
+Harassment in street,Safety,High
+Water supply not coming,Water,Low
+Violence happening nearby,Safety,Medium
+Road damaged badly,Roads,Low
+Street light not working,Electricity,Low
+Water supply not coming,Water,Medium
+Dirty streets issue,Sanitation,Medium
+Power outage in area,Electricity,High
+Violence happening nearby,Safety,High
+Road damaged badly,Roads,Medium
+Suspicious activity reported,Safety,Low
+Suspicious activity reported,Safety,Medium
+Road damaged badly,Roads,High
+Potholes on road,Roads,High
+Violence happening nearby,Safety,Medium
+Voltage fluctuation problem,Electricity,Low
+Harassment in street,Safety,Low
+Dirty streets issue,Sanitation,High
+Sewage overflow,Sanitation,Low
+Sewage overflow,Sanitation,High
+Dirty streets issue,Sanitation,Medium
+Suspicious activity reported,Safety,Low
+Road damaged badly,Roads,Medium
+Violence happening nearby,Safety,High
+Dirty streets issue,Sanitation,Medium
+Sewage overflow,Sanitation,Low
+Sewage overflow,Sanitation,Medium
+Low water pressure issue,Water,Low
+Harassment in street,Safety,Medium
+Harassment in street,Safety,Low
+Violence happening nearby,Safety,High
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,Medium
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,Low
+Violence happening nearby,Safety,High
+Sewage overflow,Sanitation,Low
+Harassment in street,Safety,Low
+Water leakage in pipeline,Water,High
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,Low
+Suspicious activity reported,Safety,Medium
+Violence happening nearby,Safety,High
+Street light not working,Electricity,Low
+Low water pressure issue,Water,High
+Suspicious activity reported,Safety,High
+Violence happening nearby,Safety,Medium
+Water supply not coming,Water,Low
+Sewage overflow,Sanitation,Low
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Road damaged badly,Roads,Medium
+Voltage fluctuation problem,Electricity,High
+Water supply not coming,Water,Low
+Suspicious activity reported,Safety,Medium
+Traffic congestion due to road work,Roads,Low
+Violence happening nearby,Safety,Low
+Road damaged badly,Roads,High
+Traffic congestion due to road work,Roads,High
+Garbage not collected,Sanitation,Low
+Water leakage in pipeline,Water,Medium
+Road damaged badly,Roads,Low
+Voltage fluctuation problem,Electricity,High
+Voltage fluctuation problem,Electricity,Medium
+Violence happening nearby,Safety,Low
+Power outage in area,Electricity,Low
+Low water pressure issue,Water,Low
+Water leakage in pipeline,Water,Low
+Power outage in area,Electricity,High
+Harassment in street,Safety,High
+Street light not working,Electricity,Low
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,Low
+Water supply not coming,Water,Medium
+Garbage not collected,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Low water pressure issue,Water,Medium
+Traffic congestion due to road work,Roads,Low
+Potholes on road,Roads,Low
+Water leakage in pipeline,Water,Medium
+Dirty streets issue,Sanitation,Medium
+Power outage in area,Electricity,High
+Street light not working,Electricity,High
+Dirty streets issue,Sanitation,Medium
+Harassment in street,Safety,High
+Sewage overflow,Sanitation,High
+Power outage in area,Electricity,Low
+Road damaged badly,Roads,High
+Street light not working,Electricity,High
+Harassment in street,Safety,High
+Power outage in area,Electricity,Low
+Garbage not collected,Sanitation,Low
+Water leakage in pipeline,Water,Medium
+Suspicious activity reported,Safety,Low
+Power outage in area,Electricity,High
+Sewage overflow,Sanitation,High
+Suspicious activity reported,Safety,Medium
+Suspicious activity reported,Safety,Medium
+Water leakage in pipeline,Water,High
+Water supply not coming,Water,High
+Water supply not coming,Water,Medium
+Water leakage in pipeline,Water,Low
+Violence happening nearby,Safety,High
+Violence happening nearby,Safety,Medium
+Garbage not collected,Sanitation,Medium
+Road damaged badly,Roads,Low
+Potholes on road,Roads,High
+Low water pressure issue,Water,Low
+Sewage overflow,Sanitation,High
+Suspicious activity reported,Safety,High
+Suspicious activity reported,Safety,High
+Dirty streets issue,Sanitation,Medium
+Power outage in area,Electricity,Medium
+Harassment in street,Safety,High
+Street light not working,Electricity,High
+Power outage in area,Electricity,Low
+Street light not working,Electricity,Low
+Suspicious activity reported,Safety,Low
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,Medium
+Potholes on road,Roads,Medium
+Low water pressure issue,Water,Medium
+Dirty streets issue,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,Low
+Suspicious activity reported,Safety,Low
+Sewage overflow,Sanitation,Low
+Garbage not collected,Sanitation,High
+Garbage not collected,Sanitation,High
+Road damaged badly,Roads,Low
+Sewage overflow,Sanitation,High
+Low water pressure issue,Water,Medium
+Traffic congestion due to road work,Roads,Medium
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,Medium
+Garbage not collected,Sanitation,Low
+Traffic congestion due to road work,Roads,Medium
+Dirty streets issue,Sanitation,Medium
+Garbage not collected,Sanitation,High
+Dirty streets issue,Sanitation,High
+Potholes on road,Roads,High
+Water supply not coming,Water,Medium
+Traffic congestion due to road work,Roads,Low
+Violence happening nearby,Safety,Medium
+Street light not working,Electricity,Medium
+Street light not working,Electricity,Low
+Garbage not collected,Sanitation,Medium
+Harassment in street,Safety,Low
+Street light not working,Electricity,High
+Power outage in area,Electricity,High
+Power outage in area,Electricity,Medium
+Street light not working,Electricity,High
+Water supply not coming,Water,High
+Suspicious activity reported,Safety,High
+Street light not working,Electricity,Low
+Road damaged badly,Roads,Medium
+Road damaged badly,Roads,Low
+Low water pressure issue,Water,High
+Violence happening nearby,Safety,High
+Traffic congestion due to road work,Roads,High
+Potholes on road,Roads,Medium
+Low water pressure issue,Water,High
+Violence happening nearby,Safety,Medium
+Potholes on road,Roads,High
+Voltage fluctuation problem,Electricity,Low
+Street light not working,Electricity,High
+Sewage overflow,Sanitation,High
+Water leakage in pipeline,Water,Low
+Traffic congestion due to road work,Roads,Low
+Dirty streets issue,Sanitation,Low
+Water leakage in pipeline,Water,Medium
+Road damaged badly,Roads,Low
+Suspicious activity reported,Safety,Medium
+Dirty streets issue,Sanitation,High
+Potholes on road,Roads,Medium
+Sewage overflow,Sanitation,High
+Harassment in street,Safety,High
+Water supply not coming,Water,Medium
+Potholes on road,Roads,Low
+Harassment in street,Safety,Medium
+Sewage overflow,Sanitation,Low
+Water supply not coming,Water,High
+Potholes on road,Roads,Low
+Water leakage in pipeline,Water,Low
+Potholes on road,Roads,Low
+Water leakage in pipeline,Water,High
+Garbage not collected,Sanitation,Low
+Potholes on road,Roads,High
+Violence happening nearby,Safety,High
+Potholes on road,Roads,Medium
+Voltage fluctuation problem,Electricity,Medium
+Harassment in street,Safety,Low
+Violence happening nearby,Safety,High
+Water supply not coming,Water,Low
+Dirty streets issue,Sanitation,High
+Potholes on road,Roads,Medium
+Power outage in area,Electricity,High
+Suspicious activity reported,Safety,High
+Road damaged badly,Roads,High
+Potholes on road,Roads,Medium
+Street light not working,Electricity,High
+Low water pressure issue,Water,Medium
+Violence happening nearby,Safety,High
+Harassment in street,Safety,High
+Garbage not collected,Sanitation,Low
+Road damaged badly,Roads,Medium
+Suspicious activity reported,Safety,High
+Garbage not collected,Sanitation,Low
+Street light not working,Electricity,Low
+Dirty streets issue,Sanitation,Medium
+Traffic congestion due to road work,Roads,High
+Road damaged badly,Roads,Medium
+Power outage in area,Electricity,Low
+Voltage fluctuation problem,Electricity,High
+Water supply not coming,Water,High
+Water leakage in pipeline,Water,High
+Voltage fluctuation problem,Electricity,Medium
+Harassment in street,Safety,Medium
+Violence happening nearby,Safety,Medium
+Low water pressure issue,Water,Low
+Sewage overflow,Sanitation,High
+Power outage in area,Electricity,Low
+Water leakage in pipeline,Water,High
+Potholes on road,Roads,High
+Water leakage in pipeline,Water,High
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,Low
+Power outage in area,Electricity,Low
+Potholes on road,Roads,High
+Low water pressure issue,Water,Low
+Sewage overflow,Sanitation,High
+Dirty streets issue,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Medium
+Suspicious activity reported,Safety,Low
+Suspicious activity reported,Safety,Low
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Water supply not coming,Water,Low
+Street light not working,Electricity,Medium
+Dirty streets issue,Sanitation,High
+Low water pressure issue,Water,Low
+Road damaged badly,Roads,Medium
+Road damaged badly,Roads,Low
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,Low
+Power outage in area,Electricity,High
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,Medium
+Dirty streets issue,Sanitation,High
+Violence happening nearby,Safety,Medium
+Water leakage in pipeline,Water,Low
+Street light not working,Electricity,Low
+Water leakage in pipeline,Water,High
+Suspicious activity reported,Safety,High
+Garbage not collected,Sanitation,Low
+Street light not working,Electricity,Low
+Street light not working,Electricity,High
+Dirty streets issue,Sanitation,High
+Suspicious activity reported,Safety,High
+Water supply not coming,Water,High
+Harassment in street,Safety,Medium
+Sewage overflow,Sanitation,Low
+Potholes on road,Roads,High
+Harassment in street,Safety,Medium
+Dirty streets issue,Sanitation,Low
+Water supply not coming,Water,Low
+Power outage in area,Electricity,Low
+Low water pressure issue,Water,High
+Violence happening nearby,Safety,High
+Harassment in street,Safety,Medium
+Water leakage in pipeline,Water,Low
+Violence happening nearby,Safety,Medium
+Traffic congestion due to road work,Roads,Medium
+Road damaged badly,Roads,Medium
+Suspicious activity reported,Safety,Medium
+Water supply not coming,Water,Medium
+Water supply not coming,Water,Medium
+Dirty streets issue,Sanitation,Low
+Street light not working,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Violence happening nearby,Safety,High
+Traffic congestion due to road work,Roads,Low
+Water supply not coming,Water,High
+Violence happening nearby,Safety,Medium
+Voltage fluctuation problem,Electricity,Medium
+Dirty streets issue,Sanitation,Low
+Road damaged badly,Roads,High
+Water supply not coming,Water,Low
+Harassment in street,Safety,High
+Street light not working,Electricity,Low
+Power outage in area,Electricity,Medium
+Traffic congestion due to road work,Roads,Medium
+Power outage in area,Electricity,Medium
+Potholes on road,Roads,High
+Garbage not collected,Sanitation,High
+Voltage fluctuation problem,Electricity,High
+Dirty streets issue,Sanitation,Low
+Sewage overflow,Sanitation,Low
+Power outage in area,Electricity,Medium
+Water leakage in pipeline,Water,Medium
+Road damaged badly,Roads,Low
+Sewage overflow,Sanitation,Low
+Water leakage in pipeline,Water,High
+Garbage not collected,Sanitation,High
+Water leakage in pipeline,Water,Low
+Dirty streets issue,Sanitation,High
+Power outage in area,Electricity,Medium
+Water supply not coming,Water,Medium
+Power outage in area,Electricity,High
+Power outage in area,Electricity,Medium
+Violence happening nearby,Safety,High
+Sewage overflow,Sanitation,High
+Street light not working,Electricity,High
+Road damaged badly,Roads,Medium
+Water supply not coming,Water,Low
+Water supply not coming,Water,High
+Street light not working,Electricity,Medium
+Street light not working,Electricity,Low
+Water leakage in pipeline,Water,Medium
+Dirty streets issue,Sanitation,High
+Potholes on road,Roads,Low
+Water supply not coming,Water,High
+Sewage overflow,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Low
+Road damaged badly,Roads,Low
+Traffic congestion due to road work,Roads,High
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,Medium
+Street light not working,Electricity,Medium
+Suspicious activity reported,Safety,High
+Road damaged badly,Roads,High
+Street light not working,Electricity,Low
+Garbage not collected,Sanitation,High
+Power outage in area,Electricity,Low
+Dirty streets issue,Sanitation,Low
+Water leakage in pipeline,Water,High
+Low water pressure issue,Water,High
+Violence happening nearby,Safety,Medium
+Harassment in street,Safety,Medium
+Dirty streets issue,Sanitation,Medium
+Water supply not coming,Water,Low
+Voltage fluctuation problem,Electricity,High
+Traffic congestion due to road work,Roads,Medium
+Potholes on road,Roads,High
+Street light not working,Electricity,Low
+Suspicious activity reported,Safety,Low
+Low water pressure issue,Water,Low
+Voltage fluctuation problem,Electricity,Medium
+Water supply not coming,Water,Medium
+Potholes on road,Roads,Low
+Street light not working,Electricity,High
+Power outage in area,Electricity,Low
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,Medium
+Harassment in street,Safety,High
+Harassment in street,Safety,High
+Road damaged badly,Roads,High
+Water supply not coming,Water,Medium
+Traffic congestion due to road work,Roads,Low
+Sewage overflow,Sanitation,Low
+Road damaged badly,Roads,Medium
+Water supply not coming,Water,Medium
+Street light not working,Electricity,High
+Low water pressure issue,Water,Low
+Voltage fluctuation problem,Electricity,Medium
+Low water pressure issue,Water,Medium
+Voltage fluctuation problem,Electricity,High
+Road damaged badly,Roads,Medium
+Traffic congestion due to road work,Roads,Low
+Road damaged badly,Roads,Low
+Water leakage in pipeline,Water,Medium
+Low water pressure issue,Water,Low
+Road damaged badly,Roads,Low
+Traffic congestion due to road work,Roads,Medium
+Voltage fluctuation problem,Electricity,High
+Street light not working,Electricity,High
+Dirty streets issue,Sanitation,Low
+Voltage fluctuation problem,Electricity,Medium
+Violence happening nearby,Safety,Low
+Water leakage in pipeline,Water,Medium
+Dirty streets issue,Sanitation,High
+Sewage overflow,Sanitation,Low
+Power outage in area,Electricity,High
+Harassment in street,Safety,Medium
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,Medium
+Street light not working,Electricity,Low
+Traffic congestion due to road work,Roads,Low
+Sewage overflow,Sanitation,Low
+Water leakage in pipeline,Water,Medium
+Traffic congestion due to road work,Roads,Low
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,Medium
+Traffic congestion due to road work,Roads,Low
+Sewage overflow,Sanitation,Medium
+Harassment in street,Safety,Medium
+Traffic congestion due to road work,Roads,High
+Voltage fluctuation problem,Electricity,Medium
+Road damaged badly,Roads,High
+Water leakage in pipeline,Water,Low
+Voltage fluctuation problem,Electricity,High
+Garbage not collected,Sanitation,Medium
+Violence happening nearby,Safety,Medium
+Dirty streets issue,Sanitation,Low
+Voltage fluctuation problem,Electricity,Low
+Street light not working,Electricity,Low
+Voltage fluctuation problem,Electricity,Low
+Road damaged badly,Roads,Medium
+Violence happening nearby,Safety,High
+Sewage overflow,Sanitation,Low
+Water leakage in pipeline,Water,Low
+Voltage fluctuation problem,Electricity,Low
+Power outage in area,Electricity,High
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,Low
+Harassment in street,Safety,High
+Sewage overflow,Sanitation,Low
+Power outage in area,Electricity,Low
+Road damaged badly,Roads,Medium
+Street light not working,Electricity,Low
+Street light not working,Electricity,Low
+Low water pressure issue,Water,High
+Street light not working,Electricity,High
+Violence happening nearby,Safety,Low
+Water leakage in pipeline,Water,High
+Potholes on road,Roads,Medium
+Sewage overflow,Sanitation,Low
+Dirty streets issue,Sanitation,High
+Low water pressure issue,Water,High
+Street light not working,Electricity,Medium
+Water leakage in pipeline,Water,Low
+Water supply not coming,Water,High
+Traffic congestion due to road work,Roads,Medium
+Power outage in area,Electricity,High
+Potholes on road,Roads,Medium
+Low water pressure issue,Water,Medium
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,High
+Harassment in street,Safety,Medium
+Street light not working,Electricity,Low
+Power outage in area,Electricity,Medium
+Violence happening nearby,Safety,Low
+Potholes on road,Roads,Medium
+Low water pressure issue,Water,Medium
+Water leakage in pipeline,Water,Low
+Suspicious activity reported,Safety,Low
+Violence happening nearby,Safety,High
+Dirty streets issue,Sanitation,Low
+Low water pressure issue,Water,High
+Harassment in street,Safety,Medium
+Low water pressure issue,Water,Medium
+Water supply not coming,Water,High
+Low water pressure issue,Water,High
+Dirty streets issue,Sanitation,High
+Garbage not collected,Sanitation,High
+Water supply not coming,Water,Low
+Potholes on road,Roads,High
+Power outage in area,Electricity,Medium
+Water supply not coming,Water,Medium
+Violence happening nearby,Safety,Medium
+Water supply not coming,Water,Low
+Road damaged badly,Roads,Medium
+Dirty streets issue,Sanitation,High
+Water supply not coming,Water,Medium
+Traffic congestion due to road work,Roads,Medium
+Traffic congestion due to road work,Roads,Medium
+Voltage fluctuation problem,Electricity,Low
+Garbage not collected,Sanitation,Medium
+Violence happening nearby,Safety,High
+Harassment in street,Safety,Medium
+Power outage in area,Electricity,Medium
+Dirty streets issue,Sanitation,High
+Dirty streets issue,Sanitation,Low
+Suspicious activity reported,Safety,Low
+Suspicious activity reported,Safety,Low
+Water supply not coming,Water,High
+Street light not working,Electricity,Medium
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Suspicious activity reported,Safety,Medium
+Sewage overflow,Sanitation,High
+Traffic congestion due to road work,Roads,Medium
+Potholes on road,Roads,Low
+Sewage overflow,Sanitation,Medium
+Sewage overflow,Sanitation,Low
+Potholes on road,Roads,High
+Water supply not coming,Water,High
+Water leakage in pipeline,Water,Medium
+Road damaged badly,Roads,High
+Power outage in area,Electricity,High
+Potholes on road,Roads,High
+Low water pressure issue,Water,Low
+Dirty streets issue,Sanitation,Medium
+Violence happening nearby,Safety,High
+Dirty streets issue,Sanitation,Low
+Potholes on road,Roads,High
+Low water pressure issue,Water,Low
+Low water pressure issue,Water,Medium
+Voltage fluctuation problem,Electricity,Medium
+Road damaged badly,Roads,Low
+Power outage in area,Electricity,Medium
+Potholes on road,Roads,Medium
+Sewage overflow,Sanitation,Medium
+Harassment in street,Safety,Medium
+Street light not working,Electricity,High
+Sewage overflow,Sanitation,Low
+Potholes on road,Roads,Low
+Street light not working,Electricity,Low
+Potholes on road,Roads,High
+Violence happening nearby,Safety,Medium
+Voltage fluctuation problem,Electricity,High
+Voltage fluctuation problem,Electricity,High
+Suspicious activity reported,Safety,High
+Violence happening nearby,Safety,Medium
+Water leakage in pipeline,Water,Low
+Water supply not coming,Water,Low
+Sewage overflow,Sanitation,Medium
+Harassment in street,Safety,Low
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,Medium
+Traffic congestion due to road work,Roads,Medium
+Water supply not coming,Water,High
+Harassment in street,Safety,High
+Sewage overflow,Sanitation,Medium
+Water supply not coming,Water,Medium
+Water leakage in pipeline,Water,Medium
+Road damaged badly,Roads,Medium
+Water supply not coming,Water,High
+Potholes on road,Roads,Medium
+Sewage overflow,Sanitation,Medium
+Voltage fluctuation problem,Electricity,High
+Traffic congestion due to road work,Roads,High
+Power outage in area,Electricity,High
+Water supply not coming,Water,High
+Water supply not coming,Water,High
+Road damaged badly,Roads,Low
+Road damaged badly,Roads,Low
+Road damaged badly,Roads,High
+Garbage not collected,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Violence happening nearby,Safety,Low
+Potholes on road,Roads,Medium
+Road damaged badly,Roads,Medium
+Violence happening nearby,Safety,Medium
+Voltage fluctuation problem,Electricity,Medium
+Water leakage in pipeline,Water,Low
+Potholes on road,Roads,High
+Street light not working,Electricity,Low
+Power outage in area,Electricity,High
+Sewage overflow,Sanitation,Low
+Road damaged badly,Roads,Low
+Power outage in area,Electricity,High
+Street light not working,Electricity,Medium
+Traffic congestion due to road work,Roads,High
+Water supply not coming,Water,Medium
+Voltage fluctuation problem,Electricity,Low
+Potholes on road,Roads,Medium
+Traffic congestion due to road work,Roads,Low
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,Medium
+Violence happening nearby,Safety,Low
+Water leakage in pipeline,Water,Medium
+Street light not working,Electricity,High
+Harassment in street,Safety,Medium
+Violence happening nearby,Safety,High
+Road damaged badly,Roads,Low
+Traffic congestion due to road work,Roads,High
+Water leakage in pipeline,Water,High
+Potholes on road,Roads,Medium
+Garbage not collected,Sanitation,Medium
+Dirty streets issue,Sanitation,High
+Violence happening nearby,Safety,Low
+Road damaged badly,Roads,Medium
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,High
+Road damaged badly,Roads,High
+Water supply not coming,Water,Low
+Dirty streets issue,Sanitation,High
+Garbage not collected,Sanitation,High
+Power outage in area,Electricity,Low
+Water leakage in pipeline,Water,Medium
+Potholes on road,Roads,Low
+Dirty streets issue,Sanitation,Medium
+Harassment in street,Safety,High
+Street light not working,Electricity,High
+Dirty streets issue,Sanitation,High
+Sewage overflow,Sanitation,High
+Power outage in area,Electricity,Low
+Water leakage in pipeline,Water,High
+Traffic congestion due to road work,Roads,High
+Voltage fluctuation problem,Electricity,Low
+Water leakage in pipeline,Water,Medium
+Harassment in street,Safety,Low
+Street light not working,Electricity,Low
+Low water pressure issue,Water,High
+Low water pressure issue,Water,Medium
+Road damaged badly,Roads,Medium
+Low water pressure issue,Water,High
+Traffic congestion due to road work,Roads,Low
+Suspicious activity reported,Safety,High
+Garbage not collected,Sanitation,Low
+Harassment in street,Safety,High
+Potholes on road,Roads,High
+Power outage in area,Electricity,Medium
+Water leakage in pipeline,Water,High
+Road damaged badly,Roads,Medium
+Water leakage in pipeline,Water,Medium
+Sewage overflow,Sanitation,High
+Voltage fluctuation problem,Electricity,Medium
+Power outage in area,Electricity,Medium
+Harassment in street,Safety,High
+Power outage in area,Electricity,High
+Garbage not collected,Sanitation,High
+Dirty streets issue,Sanitation,Medium
+Street light not working,Electricity,Low
+Water supply not coming,Water,Medium
+Suspicious activity reported,Safety,Low
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,Medium
+Water supply not coming,Water,Medium
+Harassment in street,Safety,High
+Road damaged badly,Roads,Medium
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,Low
+Power outage in area,Electricity,Medium
+Violence happening nearby,Safety,Medium
+Dirty streets issue,Sanitation,Low
+Suspicious activity reported,Safety,Medium
+Voltage fluctuation problem,Electricity,Medium
+Water leakage in pipeline,Water,Low
+Street light not working,Electricity,Medium
+Harassment in street,Safety,Medium
+Voltage fluctuation problem,Electricity,High
+Voltage fluctuation problem,Electricity,Medium
+Water supply not coming,Water,High
+Violence happening nearby,Safety,Medium
+Sewage overflow,Sanitation,Medium
+Dirty streets issue,Sanitation,Medium
+Traffic congestion due to road work,Roads,Low
+Road damaged badly,Roads,High
+Water leakage in pipeline,Water,High
+Sewage overflow,Sanitation,High
+Voltage fluctuation problem,Electricity,Medium
+Violence happening nearby,Safety,Medium
+Street light not working,Electricity,Medium
+Water supply not coming,Water,Low
+Suspicious activity reported,Safety,High
+Low water pressure issue,Water,Low
+Water leakage in pipeline,Water,Low
+Low water pressure issue,Water,Low
+Water leakage in pipeline,Water,High
+Garbage not collected,Sanitation,Medium
+Garbage not collected,Sanitation,Low
+Water supply not coming,Water,High
+Dirty streets issue,Sanitation,Low
+Traffic congestion due to road work,Roads,High
+Water supply not coming,Water,Low
+Harassment in street,Safety,Low
+Harassment in street,Safety,Low
+Harassment in street,Safety,Low
+Garbage not collected,Sanitation,Medium
+Harassment in street,Safety,Medium
+Suspicious activity reported,Safety,High
+Road damaged badly,Roads,Medium
+Traffic congestion due to road work,Roads,High
+Water supply not coming,Water,Low
+Dirty streets issue,Sanitation,High
+Harassment in street,Safety,High
+Suspicious activity reported,Safety,Medium
+Low water pressure issue,Water,Medium
+Traffic congestion due to road work,Roads,Low
+Violence happening nearby,Safety,Low
+Water supply not coming,Water,High
+Potholes on road,Roads,Low
+Power outage in area,Electricity,Medium
+Violence happening nearby,Safety,Low
+Low water pressure issue,Water,Low
+Harassment in street,Safety,Medium
+Low water pressure issue,Water,Low
+Dirty streets issue,Sanitation,High
+Harassment in street,Safety,Low
+Road damaged badly,Roads,High
+Road damaged badly,Roads,Medium
+Traffic congestion due to road work,Roads,Medium
+Voltage fluctuation problem,Electricity,High
+Low water pressure issue,Water,Low
+Low water pressure issue,Water,Medium
+Harassment in street,Safety,High
+Sewage overflow,Sanitation,High
+Sewage overflow,Sanitation,Low
+Suspicious activity reported,Safety,High
+Low water pressure issue,Water,High
+Water leakage in pipeline,Water,Low
+Low water pressure issue,Water,High
+Voltage fluctuation problem,Electricity,Low
+Power outage in area,Electricity,High
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,Low
+Low water pressure issue,Water,High
+Sewage overflow,Sanitation,Low
+Voltage fluctuation problem,Electricity,Medium
+Suspicious activity reported,Safety,Medium
+Garbage not collected,Sanitation,Low
+Water supply not coming,Water,High
+Water supply not coming,Water,Medium
+Potholes on road,Roads,Low
+Road damaged badly,Roads,Low
+Harassment in street,Safety,Low
+Harassment in street,Safety,High
+Street light not working,Electricity,High
+Low water pressure issue,Water,High
+Harassment in street,Safety,Low
+Traffic congestion due to road work,Roads,Low
+Garbage not collected,Sanitation,Low
+Water leakage in pipeline,Water,Medium
+Water supply not coming,Water,Medium
+Garbage not collected,Sanitation,High
+Water supply not coming,Water,Medium
+Potholes on road,Roads,Medium
+Low water pressure issue,Water,Low
+Suspicious activity reported,Safety,Medium
+Traffic congestion due to road work,Roads,Low
+Power outage in area,Electricity,Low
+Suspicious activity reported,Safety,Medium
+Garbage not collected,Sanitation,Low
+Traffic congestion due to road work,Roads,Medium
+Road damaged badly,Roads,High
+Garbage not collected,Sanitation,Medium
+Garbage not collected,Sanitation,Low
+Sewage overflow,Sanitation,High
+Dirty streets issue,Sanitation,Medium
+Violence happening nearby,Safety,Low
+Low water pressure issue,Water,Low
+Road damaged badly,Roads,Low
+Suspicious activity reported,Safety,High
+Traffic congestion due to road work,Roads,Medium
+Violence happening nearby,Safety,Medium
+Low water pressure issue,Water,Medium
+Dirty streets issue,Sanitation,Low
+Violence happening nearby,Safety,Low
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,Low
+Road damaged badly,Roads,Medium
+Power outage in area,Electricity,High
+Street light not working,Electricity,Low
+Water supply not coming,Water,High
+Low water pressure issue,Water,Medium
+Dirty streets issue,Sanitation,Low
+Potholes on road,Roads,Medium
+Traffic congestion due to road work,Roads,Medium
+Dirty streets issue,Sanitation,Low
+Street light not working,Electricity,High
+Suspicious activity reported,Safety,Medium
+Dirty streets issue,Sanitation,Medium
+Suspicious activity reported,Safety,Medium
+Violence happening nearby,Safety,High
+Power outage in area,Electricity,Medium
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,High
+Traffic congestion due to road work,Roads,High
+Suspicious activity reported,Safety,Medium
+Traffic congestion due to road work,Roads,High
+Violence happening nearby,Safety,High
+Voltage fluctuation problem,Electricity,Medium
+Potholes on road,Roads,Low
+Violence happening nearby,Safety,High
+Voltage fluctuation problem,Electricity,Low
+Sewage overflow,Sanitation,Medium
+Potholes on road,Roads,Medium
+Suspicious activity reported,Safety,Low
+Potholes on road,Roads,Low
+Voltage fluctuation problem,Electricity,Low
+Sewage overflow,Sanitation,Low
+Water leakage in pipeline,Water,Medium
+Potholes on road,Roads,Medium
+Harassment in street,Safety,Medium
+Low water pressure issue,Water,High
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,Low
+Violence happening nearby,Safety,High
+Water leakage in pipeline,Water,High
+Sewage overflow,Sanitation,Medium
+Street light not working,Electricity,High
+Dirty streets issue,Sanitation,Medium
+Suspicious activity reported,Safety,Medium
+Water leakage in pipeline,Water,High
+Violence happening nearby,Safety,Medium
+Garbage not collected,Sanitation,High
+Low water pressure issue,Water,Low
+Sewage overflow,Sanitation,Low
+Dirty streets issue,Sanitation,Low
+Suspicious activity reported,Safety,High
+Road damaged badly,Roads,Low
+Street light not working,Electricity,High
+Voltage fluctuation problem,Electricity,High
+Suspicious activity reported,Safety,Medium
+Harassment in street,Safety,High
+Voltage fluctuation problem,Electricity,High
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Water supply not coming,Water,Medium
+Water leakage in pipeline,Water,High
+Dirty streets issue,Sanitation,Low
+Garbage not collected,Sanitation,Medium
+Violence happening nearby,Safety,Low
+Water leakage in pipeline,Water,Medium
+Violence happening nearby,Safety,High
+Power outage in area,Electricity,High
+Road damaged badly,Roads,Medium
+Power outage in area,Electricity,Low
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,Low
+Street light not working,Electricity,High
+Harassment in street,Safety,Low
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,Medium
+Water supply not coming,Water,Low
+Traffic congestion due to road work,Roads,Medium
+Suspicious activity reported,Safety,Medium
+Water leakage in pipeline,Water,Low
+Sewage overflow,Sanitation,Low
+Water leakage in pipeline,Water,High
+Low water pressure issue,Water,Low
+Voltage fluctuation problem,Electricity,Low
+Water leakage in pipeline,Water,Medium
+Dirty streets issue,Sanitation,Low
+Suspicious activity reported,Safety,High
+Dirty streets issue,Sanitation,Low
+Violence happening nearby,Safety,High
+Power outage in area,Electricity,Low
+Low water pressure issue,Water,Low
+Suspicious activity reported,Safety,Low
+Voltage fluctuation problem,Electricity,Low
+Traffic congestion due to road work,Roads,Low
+Violence happening nearby,Safety,Low
+Water leakage in pipeline,Water,Medium
+Suspicious activity reported,Safety,High
+Voltage fluctuation problem,Electricity,Low
+Sewage overflow,Sanitation,High
+Traffic congestion due to road work,Roads,Medium
+Sewage overflow,Sanitation,Medium
+Water leakage in pipeline,Water,High
+Violence happening nearby,Safety,High
+Street light not working,Electricity,Low
+Sewage overflow,Sanitation,High
+Water supply not coming,Water,High
+Voltage fluctuation problem,Electricity,Medium
+Sewage overflow,Sanitation,Medium
+Garbage not collected,Sanitation,High
+Road damaged badly,Roads,Low
+Sewage overflow,Sanitation,High
+Voltage fluctuation problem,Electricity,Low
+Power outage in area,Electricity,Medium
+Potholes on road,Roads,High
+Voltage fluctuation problem,Electricity,Low
+Garbage not collected,Sanitation,Medium
+Street light not working,Electricity,Low
+Traffic congestion due to road work,Roads,Medium
+Dirty streets issue,Sanitation,High
+Street light not working,Electricity,Low
+Road damaged badly,Roads,Medium
+Potholes on road,Roads,High
+Suspicious activity reported,Safety,Low
+Potholes on road,Roads,Medium
+Water leakage in pipeline,Water,Medium
+Potholes on road,Roads,Medium
+Sewage overflow,Sanitation,High
+Street light not working,Electricity,High
+Potholes on road,Roads,Low
+Harassment in street,Safety,High
+Water leakage in pipeline,Water,Low
+Dirty streets issue,Sanitation,High
+Road damaged badly,Roads,Medium
+Water leakage in pipeline,Water,High
+Suspicious activity reported,Safety,Medium
+Potholes on road,Roads,Medium
+Traffic congestion due to road work,Roads,Medium
+Voltage fluctuation problem,Electricity,Low
+Violence happening nearby,Safety,Medium
+Traffic congestion due to road work,Roads,Medium
+Violence happening nearby,Safety,Low
+Sewage overflow,Sanitation,Low
+Water supply not coming,Water,Medium
+Water supply not coming,Water,Low
+Low water pressure issue,Water,Low
+Voltage fluctuation problem,Electricity,High
+Potholes on road,Roads,High
+Voltage fluctuation problem,Electricity,High
+Dirty streets issue,Sanitation,Medium
+Dirty streets issue,Sanitation,High
+Road damaged badly,Roads,Medium
+Harassment in street,Safety,Medium
+Dirty streets issue,Sanitation,Medium
+Suspicious activity reported,Safety,High
+Sewage overflow,Sanitation,Medium
+Sewage overflow,Sanitation,High
+Potholes on road,Roads,High
+Low water pressure issue,Water,Low
+Power outage in area,Electricity,Medium
+Traffic congestion due to road work,Roads,Medium
+Road damaged badly,Roads,Low
+Violence happening nearby,Safety,Medium
+Potholes on road,Roads,Medium
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,Low
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,Low
+Power outage in area,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Potholes on road,Roads,High
+Road damaged badly,Roads,Low
+Sewage overflow,Sanitation,Medium
+Harassment in street,Safety,Medium
+Road damaged badly,Roads,Low
+Harassment in street,Safety,Low
+Water supply not coming,Water,Low
+Traffic congestion due to road work,Roads,Medium
+Water leakage in pipeline,Water,Low
+Power outage in area,Electricity,High
+Potholes on road,Roads,Medium
+Potholes on road,Roads,High
+Dirty streets issue,Sanitation,Medium
+Sewage overflow,Sanitation,Medium
+Road damaged badly,Roads,Low
+Voltage fluctuation problem,Electricity,Medium
+Suspicious activity reported,Safety,Low
+Road damaged badly,Roads,High
+Sewage overflow,Sanitation,High
+Harassment in street,Safety,Low
+Water supply not coming,Water,Low
+Potholes on road,Roads,Medium
+Water supply not coming,Water,Medium
+Harassment in street,Safety,High
+Traffic congestion due to road work,Roads,High
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,Medium
+Low water pressure issue,Water,Low
+Water leakage in pipeline,Water,Medium
+Power outage in area,Electricity,Low
+Violence happening nearby,Safety,High
+Street light not working,Electricity,High
+Low water pressure issue,Water,High
+Traffic congestion due to road work,Roads,Low
+Traffic congestion due to road work,Roads,Low
+Street light not working,Electricity,Low
+Sewage overflow,Sanitation,Medium
+Power outage in area,Electricity,High
+Voltage fluctuation problem,Electricity,Low
+Street light not working,Electricity,High
+Harassment in street,Safety,High
+Road damaged badly,Roads,Low
+Power outage in area,Electricity,Low
+Street light not working,Electricity,Low
+Road damaged badly,Roads,Low
+Traffic congestion due to road work,Roads,Low
+Power outage in area,Electricity,Low
+Garbage not collected,Sanitation,High
+Garbage not collected,Sanitation,Low
+Violence happening nearby,Safety,Medium
+Water supply not coming,Water,Low
+Street light not working,Electricity,High
+Garbage not collected,Sanitation,High
+Water leakage in pipeline,Water,Low
+Power outage in area,Electricity,Low
+Voltage fluctuation problem,Electricity,High
+Water supply not coming,Water,High
+Garbage not collected,Sanitation,High
+Suspicious activity reported,Safety,Medium
+Garbage not collected,Sanitation,Low
+Dirty streets issue,Sanitation,Medium
+Water supply not coming,Water,High
+Low water pressure issue,Water,Medium
+Potholes on road,Roads,Medium
+Street light not working,Electricity,High
+Violence happening nearby,Safety,High
+Garbage not collected,Sanitation,Medium
+Water supply not coming,Water,Medium
+Low water pressure issue,Water,Medium
+Road damaged badly,Roads,Medium
+Water supply not coming,Water,Medium
+Harassment in street,Safety,High
+Sewage overflow,Sanitation,High
+Suspicious activity reported,Safety,Low
+Traffic congestion due to road work,Roads,High
+Voltage fluctuation problem,Electricity,Medium
+Water supply not coming,Water,High
+Harassment in street,Safety,Medium
+Power outage in area,Electricity,Low
+Street light not working,Electricity,High
+Garbage not collected,Sanitation,Low
+Sewage overflow,Sanitation,High
+Voltage fluctuation problem,Electricity,High
+Garbage not collected,Sanitation,Low
+Violence happening nearby,Safety,Low
+Water supply not coming,Water,Low
+Violence happening nearby,Safety,Medium
+Road damaged badly,Roads,High
+Sewage overflow,Sanitation,High
+Power outage in area,Electricity,Low
+Harassment in street,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Garbage not collected,Sanitation,Medium
+Violence happening nearby,Safety,Medium
+Sewage overflow,Sanitation,Low
+Garbage not collected,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Voltage fluctuation problem,Electricity,High
+Road damaged badly,Roads,Low
+Suspicious activity reported,Safety,Low
+Water supply not coming,Water,Medium
+Suspicious activity reported,Safety,Low
+Potholes on road,Roads,Medium
+Violence happening nearby,Safety,Medium
+Low water pressure issue,Water,Low
+Water leakage in pipeline,Water,Low
+Sewage overflow,Sanitation,High
+Harassment in street,Safety,High
+Power outage in area,Electricity,Low
+Low water pressure issue,Water,Medium
+Violence happening nearby,Safety,Medium
+Traffic congestion due to road work,Roads,Medium
+Water supply not coming,Water,Medium
+Harassment in street,Safety,High
+Water leakage in pipeline,Water,Low
+Traffic congestion due to road work,Roads,Low
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,Medium
+Water leakage in pipeline,Water,Low
+Voltage fluctuation problem,Electricity,High
+Low water pressure issue,Water,Medium
+Harassment in street,Safety,Low
+Dirty streets issue,Sanitation,Low
+Water leakage in pipeline,Water,Low
+Violence happening nearby,Safety,Medium
+Dirty streets issue,Sanitation,High
+Water supply not coming,Water,High
+Violence happening nearby,Safety,Low
+Suspicious activity reported,Safety,Medium
+Garbage not collected,Sanitation,Medium
+Dirty streets issue,Sanitation,High
+Sewage overflow,Sanitation,High
+Water leakage in pipeline,Water,High
+Street light not working,Electricity,Low
+Voltage fluctuation problem,Electricity,Low
+Garbage not collected,Sanitation,Medium
+Water supply not coming,Water,Medium
+Harassment in street,Safety,Medium
+Power outage in area,Electricity,High
+Harassment in street,Safety,Low
+Voltage fluctuation problem,Electricity,Low
+Garbage not collected,Sanitation,High
+Low water pressure issue,Water,High
+Violence happening nearby,Safety,Low
+Garbage not collected,Sanitation,Low
+Violence happening nearby,Safety,Low
+Street light not working,Electricity,Medium
+Power outage in area,Electricity,Low
+Violence happening nearby,Safety,Low
+Traffic congestion due to road work,Roads,Medium
+Road damaged badly,Roads,Low
+Traffic congestion due to road work,Roads,Medium
+Voltage fluctuation problem,Electricity,High
+Water leakage in pipeline,Water,Low
+Garbage not collected,Sanitation,High
+Violence happening nearby,Safety,Low
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,Medium
+Street light not working,Electricity,High
+Low water pressure issue,Water,High
+Harassment in street,Safety,Medium
+Sewage overflow,Sanitation,Low
+Traffic congestion due to road work,Roads,Medium
+Water supply not coming,Water,High
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,Medium
+Traffic congestion due to road work,Roads,Low
+Traffic congestion due to road work,Roads,High
+Road damaged badly,Roads,Medium
+Voltage fluctuation problem,Electricity,Low
+Traffic congestion due to road work,Roads,Low
+Water leakage in pipeline,Water,High
+Low water pressure issue,Water,Medium
+Suspicious activity reported,Safety,Medium
+Power outage in area,Electricity,Low
+Traffic congestion due to road work,Roads,High
+Low water pressure issue,Water,Medium
+Garbage not collected,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,High
+Low water pressure issue,Water,Medium
+Low water pressure issue,Water,High
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,Medium
+Power outage in area,Electricity,Medium
+Potholes on road,Roads,Medium
+Potholes on road,Roads,High
+Low water pressure issue,Water,Medium
+Water supply not coming,Water,High
+Potholes on road,Roads,Medium
+Suspicious activity reported,Safety,High
+Garbage not collected,Sanitation,Low
+Sewage overflow,Sanitation,Low
+Traffic congestion due to road work,Roads,Low
+Suspicious activity reported,Safety,Medium
+Power outage in area,Electricity,Medium
+Harassment in street,Safety,Medium
+Voltage fluctuation problem,Electricity,High
+Sewage overflow,Sanitation,Low
+Low water pressure issue,Water,Medium
+Sewage overflow,Sanitation,Medium
+Dirty streets issue,Sanitation,High
+Sewage overflow,Sanitation,Medium
+Harassment in street,Safety,Medium
+Harassment in street,Safety,Low
+Violence happening nearby,Safety,Low
+Low water pressure issue,Water,High
+Water leakage in pipeline,Water,Medium
+Violence happening nearby,Safety,Medium
+Sewage overflow,Sanitation,High
+Road damaged badly,Roads,Low
+Sewage overflow,Sanitation,High
+Street light not working,Electricity,High
+Traffic congestion due to road work,Roads,Medium
+Street light not working,Electricity,Low
+Road damaged badly,Roads,Medium
+Power outage in area,Electricity,High
+Voltage fluctuation problem,Electricity,Medium
+Violence happening nearby,Safety,Medium
+Suspicious activity reported,Safety,Medium
+Street light not working,Electricity,Medium
+Traffic congestion due to road work,Roads,High
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,Low
+Street light not working,Electricity,Low
+Street light not working,Electricity,Medium
+Water leakage in pipeline,Water,Low
+Sewage overflow,Sanitation,High
+Dirty streets issue,Sanitation,High
+Water supply not coming,Water,High
+Street light not working,Electricity,High
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,Low
+Suspicious activity reported,Safety,Medium
+Traffic congestion due to road work,Roads,Low
+Traffic congestion due to road work,Roads,High
+Potholes on road,Roads,High
+Power outage in area,Electricity,Low
+Low water pressure issue,Water,Low
+Suspicious activity reported,Safety,Low
+Water supply not coming,Water,Medium
+Harassment in street,Safety,High
+Traffic congestion due to road work,Roads,Low
+Road damaged badly,Roads,Low
+Water supply not coming,Water,Low
+Traffic congestion due to road work,Roads,Medium
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,Low
+Potholes on road,Roads,High
+Water supply not coming,Water,High
+Violence happening nearby,Safety,High
+Water leakage in pipeline,Water,Medium
+Road damaged badly,Roads,High
+Traffic congestion due to road work,Roads,High
+Garbage not collected,Sanitation,Low
+Sewage overflow,Sanitation,Low
+Road damaged badly,Roads,Medium
+Low water pressure issue,Water,Low
+Suspicious activity reported,Safety,High
+Violence happening nearby,Safety,Low
+Garbage not collected,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Water supply not coming,Water,High
+Dirty streets issue,Sanitation,High
+Violence happening nearby,Safety,Medium
+Violence happening nearby,Safety,High
+Suspicious activity reported,Safety,Medium
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,Medium
+Low water pressure issue,Water,Medium
+Water supply not coming,Water,Medium
+Street light not working,Electricity,Medium
+Power outage in area,Electricity,Medium
+Potholes on road,Roads,High
+Low water pressure issue,Water,High
+Voltage fluctuation problem,Electricity,High
+Low water pressure issue,Water,Low
+Traffic congestion due to road work,Roads,Low
+Potholes on road,Roads,High
+Low water pressure issue,Water,Low
+Street light not working,Electricity,High
+Potholes on road,Roads,Medium
+Suspicious activity reported,Safety,Medium
+Suspicious activity reported,Safety,Medium
+Dirty streets issue,Sanitation,Medium
+Power outage in area,Electricity,Medium
+Harassment in street,Safety,Low
+Voltage fluctuation problem,Electricity,Medium
+Power outage in area,Electricity,Low
+Power outage in area,Electricity,Low
+Violence happening nearby,Safety,Low
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,Medium
+Sewage overflow,Sanitation,Low
+Voltage fluctuation problem,Electricity,High
+Harassment in street,Safety,Low
+Sewage overflow,Sanitation,High
+Harassment in street,Safety,High
+Water leakage in pipeline,Water,High
+Power outage in area,Electricity,High
+Low water pressure issue,Water,High
+Traffic congestion due to road work,Roads,Low
+Road damaged badly,Roads,High
+Dirty streets issue,Sanitation,High
+Water leakage in pipeline,Water,Low
+Water supply not coming,Water,High
+Potholes on road,Roads,High
+Sewage overflow,Sanitation,Low
+Traffic congestion due to road work,Roads,High
+Low water pressure issue,Water,Low
+Dirty streets issue,Sanitation,Medium
+Water leakage in pipeline,Water,Low
+Low water pressure issue,Water,Low
+Voltage fluctuation problem,Electricity,Low
+Violence happening nearby,Safety,High
+Harassment in street,Safety,High
+Road damaged badly,Roads,Medium
+Street light not working,Electricity,Medium
+Potholes on road,Roads,Medium
+Suspicious activity reported,Safety,Medium
+Water leakage in pipeline,Water,Medium
+Suspicious activity reported,Safety,High
+Garbage not collected,Sanitation,High
+Low water pressure issue,Water,Low
+Traffic congestion due to road work,Roads,Medium
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,High
+Violence happening nearby,Safety,Medium
+Violence happening nearby,Safety,Low
+Water leakage in pipeline,Water,Medium
+Sewage overflow,Sanitation,Medium
+Street light not working,Electricity,High
+Traffic congestion due to road work,Roads,Low
+Traffic congestion due to road work,Roads,Low
+Road damaged badly,Roads,Medium
+Water leakage in pipeline,Water,Low
+Water supply not coming,Water,Medium
+Sewage overflow,Sanitation,Low
+Sewage overflow,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Medium
+Suspicious activity reported,Safety,Low
+Voltage fluctuation problem,Electricity,Medium
+Voltage fluctuation problem,Electricity,High
+Harassment in street,Safety,Low
+Street light not working,Electricity,High
+Traffic congestion due to road work,Roads,High
+Water supply not coming,Water,High
+Water leakage in pipeline,Water,Medium
+Road damaged badly,Roads,Medium
+Power outage in area,Electricity,Low
+Garbage not collected,Sanitation,Low
+Traffic congestion due to road work,Roads,Medium
+Harassment in street,Safety,High
+Power outage in area,Electricity,Low
+Traffic congestion due to road work,Roads,Medium
+Garbage not collected,Sanitation,High
+Potholes on road,Roads,Low
+Traffic congestion due to road work,Roads,Low
+Voltage fluctuation problem,Electricity,Low
+Sewage overflow,Sanitation,Low
+Traffic congestion due to road work,Roads,Low
+Garbage not collected,Sanitation,High
+Potholes on road,Roads,High
+Harassment in street,Safety,Medium
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,High
+Violence happening nearby,Safety,Low
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,Medium
+Suspicious activity reported,Safety,High
+Voltage fluctuation problem,Electricity,Low
+Power outage in area,Electricity,High
+Potholes on road,Roads,High
+Dirty streets issue,Sanitation,Medium
+Water leakage in pipeline,Water,Low
+Dirty streets issue,Sanitation,High
+Harassment in street,Safety,High
+Harassment in street,Safety,Low
+Suspicious activity reported,Safety,High
+Suspicious activity reported,Safety,Low
+Suspicious activity reported,Safety,Medium
+Water supply not coming,Water,Medium
+Low water pressure issue,Water,High
+Sewage overflow,Sanitation,Low
+Violence happening nearby,Safety,Low
+Traffic congestion due to road work,Roads,High
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,Low
+Suspicious activity reported,Safety,Low
+Water supply not coming,Water,Low
+Potholes on road,Roads,Low
+Power outage in area,Electricity,Medium
+Potholes on road,Roads,Low
+Violence happening nearby,Safety,Low
+Street light not working,Electricity,Medium
+Water supply not coming,Water,Medium
+Traffic congestion due to road work,Roads,Medium
+Low water pressure issue,Water,Medium
+Street light not working,Electricity,Low
+Dirty streets issue,Sanitation,Medium
+Power outage in area,Electricity,Medium
+Street light not working,Electricity,Medium
+Power outage in area,Electricity,Low
+Dirty streets issue,Sanitation,High
+Garbage not collected,Sanitation,Low
+Voltage fluctuation problem,Electricity,High
+Water supply not coming,Water,Medium
+Traffic congestion due to road work,Roads,Medium
+Street light not working,Electricity,High
+Road damaged badly,Roads,Low
+Water leakage in pipeline,Water,Low
+Violence happening nearby,Safety,Low
+Street light not working,Electricity,High
+Suspicious activity reported,Safety,Low
+Traffic congestion due to road work,Roads,Low
+Low water pressure issue,Water,Low
+Garbage not collected,Sanitation,Low
+Voltage fluctuation problem,Electricity,High
+Power outage in area,Electricity,Low
+Street light not working,Electricity,Medium
+Harassment in street,Safety,Low
+Power outage in area,Electricity,Low
+Harassment in street,Safety,Medium
+Water leakage in pipeline,Water,Medium
+Sewage overflow,Sanitation,Low
+Violence happening nearby,Safety,Medium
+Garbage not collected,Sanitation,Medium
+Water leakage in pipeline,Water,High
+Low water pressure issue,Water,High
+Garbage not collected,Sanitation,High
+Traffic congestion due to road work,Roads,Medium
+Garbage not collected,Sanitation,High
+Harassment in street,Safety,High
+Water leakage in pipeline,Water,High
+Dirty streets issue,Sanitation,High
+Street light not working,Electricity,Medium
+Harassment in street,Safety,High
+Water supply not coming,Water,High
+Potholes on road,Roads,High
+Street light not working,Electricity,High
+Water leakage in pipeline,Water,Medium
+Harassment in street,Safety,High
+Water leakage in pipeline,Water,Medium
+Street light not working,Electricity,Medium
+Street light not working,Electricity,Medium
+Dirty streets issue,Sanitation,Medium
+Garbage not collected,Sanitation,Medium
+Harassment in street,Safety,Low
+Road damaged badly,Roads,Medium
+Sewage overflow,Sanitation,Medium
+Garbage not collected,Sanitation,Medium
+Garbage not collected,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Low
+Suspicious activity reported,Safety,Medium
+Voltage fluctuation problem,Electricity,Medium
+Road damaged badly,Roads,High
+Traffic congestion due to road work,Roads,Medium
+Harassment in street,Safety,High
+Voltage fluctuation problem,Electricity,Low
+Dirty streets issue,Sanitation,Medium
+Low water pressure issue,Water,Low
+Traffic congestion due to road work,Roads,High
+Harassment in street,Safety,Medium
+Potholes on road,Roads,Medium
+Dirty streets issue,Sanitation,Low
+Garbage not collected,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,Low
+Suspicious activity reported,Safety,High
+Power outage in area,Electricity,High
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Sewage overflow,Sanitation,Medium
+Water leakage in pipeline,Water,Low
+Water leakage in pipeline,Water,Medium
+Water supply not coming,Water,Low
+Water leakage in pipeline,Water,Medium
+Power outage in area,Electricity,Medium
+Voltage fluctuation problem,Electricity,Low
+Garbage not collected,Sanitation,Low
+Road damaged badly,Roads,Low
+Garbage not collected,Sanitation,High
+Street light not working,Electricity,High
+Harassment in street,Safety,Low
+Sewage overflow,Sanitation,High
+Sewage overflow,Sanitation,Low
+Sewage overflow,Sanitation,High
+Water leakage in pipeline,Water,High
+Suspicious activity reported,Safety,Low
+Harassment in street,Safety,Low
+Dirty streets issue,Sanitation,Medium
+Garbage not collected,Sanitation,High
+Water leakage in pipeline,Water,Low
+Power outage in area,Electricity,Low
+Dirty streets issue,Sanitation,Medium
+Power outage in area,Electricity,High
+Garbage not collected,Sanitation,Low
+Traffic congestion due to road work,Roads,High
+Water leakage in pipeline,Water,High
+Traffic congestion due to road work,Roads,Low
+Traffic congestion due to road work,Roads,Low
+Traffic congestion due to road work,Roads,High
+Street light not working,Electricity,Low
+Garbage not collected,Sanitation,Medium
+Road damaged badly,Roads,Low
+Power outage in area,Electricity,Medium
+Voltage fluctuation problem,Electricity,High
+Garbage not collected,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Low
+Violence happening nearby,Safety,Medium
+Suspicious activity reported,Safety,Low
+Potholes on road,Roads,High
+Road damaged badly,Roads,High
+Dirty streets issue,Sanitation,Low
+Suspicious activity reported,Safety,Low
+Suspicious activity reported,Safety,High
+Traffic congestion due to road work,Roads,Medium
+Street light not working,Electricity,Medium
+Road damaged badly,Roads,High
+Power outage in area,Electricity,Medium
+Violence happening nearby,Safety,Medium
+Harassment in street,Safety,High
+Garbage not collected,Sanitation,Medium
+Road damaged badly,Roads,High
+Voltage fluctuation problem,Electricity,Medium
+Water leakage in pipeline,Water,Medium
+Violence happening nearby,Safety,Medium
+Power outage in area,Electricity,Medium
+Suspicious activity reported,Safety,Medium
+Sewage overflow,Sanitation,Low
+Violence happening nearby,Safety,Low
+Dirty streets issue,Sanitation,Low
+Garbage not collected,Sanitation,Low
+Garbage not collected,Sanitation,Medium
+Dirty streets issue,Sanitation,Medium
+Dirty streets issue,Sanitation,Medium
+Low water pressure issue,Water,Low
+Potholes on road,Roads,Low
+Water supply not coming,Water,High
+Road damaged badly,Roads,High
+Suspicious activity reported,Safety,Low
+Water leakage in pipeline,Water,Low
+Violence happening nearby,Safety,Low
+Harassment in street,Safety,Low
+Road damaged badly,Roads,Medium
+Sewage overflow,Sanitation,High
+Street light not working,Electricity,Low
+Road damaged badly,Roads,Low
+Suspicious activity reported,Safety,Medium
+Traffic congestion due to road work,Roads,Medium
+Voltage fluctuation problem,Electricity,Medium
+Violence happening nearby,Safety,Low
+Traffic congestion due to road work,Roads,Low
+Violence happening nearby,Safety,Low
+Harassment in street,Safety,High
+Violence happening nearby,Safety,Medium
+Voltage fluctuation problem,Electricity,High
+Potholes on road,Roads,Medium
+Suspicious activity reported,Safety,High
+Power outage in area,Electricity,High
+Street light not working,Electricity,Medium
+Potholes on road,Roads,Low
+Violence happening nearby,Safety,High
+Road damaged badly,Roads,High
+Sewage overflow,Sanitation,Low
+Road damaged badly,Roads,High
+Dirty streets issue,Sanitation,Medium
+Dirty streets issue,Sanitation,Medium
+Sewage overflow,Sanitation,High
+Suspicious activity reported,Safety,Medium
+Suspicious activity reported,Safety,High
+Suspicious activity reported,Safety,Medium
+Suspicious activity reported,Safety,Low
+Potholes on road,Roads,Medium
+Violence happening nearby,Safety,Low
+Dirty streets issue,Sanitation,High
+Violence happening nearby,Safety,High
+Garbage not collected,Sanitation,Medium
+Suspicious activity reported,Safety,Medium
+Water leakage in pipeline,Water,High
+Voltage fluctuation problem,Electricity,Low
+Low water pressure issue,Water,Low
+Low water pressure issue,Water,High
+Water leakage in pipeline,Water,Low
+Violence happening nearby,Safety,Medium
+Road damaged badly,Roads,Low
+Power outage in area,Electricity,High
+Low water pressure issue,Water,Low
+Voltage fluctuation problem,Electricity,Low
+Potholes on road,Roads,Medium
+Harassment in street,Safety,Medium
+Voltage fluctuation problem,Electricity,Medium
+Low water pressure issue,Water,High
+Water leakage in pipeline,Water,High
+Potholes on road,Roads,Medium
+Suspicious activity reported,Safety,High
+Garbage not collected,Sanitation,High
+Low water pressure issue,Water,High
+Street light not working,Electricity,Medium
+Power outage in area,Electricity,High
+Garbage not collected,Sanitation,Medium
+Low water pressure issue,Water,Medium
+Power outage in area,Electricity,Low
+Potholes on road,Roads,High
+Voltage fluctuation problem,Electricity,High
+Low water pressure issue,Water,Low
+Suspicious activity reported,Safety,Medium
+Suspicious activity reported,Safety,Medium
+Violence happening nearby,Safety,High
+Low water pressure issue,Water,Medium
+Voltage fluctuation problem,Electricity,Low
+Dirty streets issue,Sanitation,High
+Water leakage in pipeline,Water,High
+Road damaged badly,Roads,Medium
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,High
+Water leakage in pipeline,Water,Low
+Low water pressure issue,Water,Medium
+Violence happening nearby,Safety,Medium
+Dirty streets issue,Sanitation,Medium
+Potholes on road,Roads,High
+Sewage overflow,Sanitation,High
+Potholes on road,Roads,Medium
+Road damaged badly,Roads,Medium
+Sewage overflow,Sanitation,Medium
+Violence happening nearby,Safety,High
+Traffic congestion due to road work,Roads,Medium
+Water supply not coming,Water,Medium
+Garbage not collected,Sanitation,Low
+Water supply not coming,Water,Medium
+Sewage overflow,Sanitation,Medium
+Dirty streets issue,Sanitation,Medium
+Water leakage in pipeline,Water,High
+Power outage in area,Electricity,Low
+Traffic congestion due to road work,Roads,High
+Suspicious activity reported,Safety,High
+Harassment in street,Safety,Low
+Power outage in area,Electricity,Low
+Traffic congestion due to road work,Roads,Low
+Street light not working,Electricity,Low
+Potholes on road,Roads,Medium
+Street light not working,Electricity,High
+Harassment in street,Safety,Medium
+Low water pressure issue,Water,High
+Suspicious activity reported,Safety,High
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,High
+Sewage overflow,Sanitation,Medium
+Low water pressure issue,Water,Medium
+Potholes on road,Roads,Medium
+Traffic congestion due to road work,Roads,Low
+Potholes on road,Roads,Low
+Dirty streets issue,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Street light not working,Electricity,Low
+Power outage in area,Electricity,Low
+Low water pressure issue,Water,High
+Road damaged badly,Roads,High
+Dirty streets issue,Sanitation,High
+Traffic congestion due to road work,Roads,Low
+Suspicious activity reported,Safety,Low
+Suspicious activity reported,Safety,High
+Water supply not coming,Water,Low
+Garbage not collected,Sanitation,Low
+Violence happening nearby,Safety,Low
+Water supply not coming,Water,High
+Water supply not coming,Water,Medium
+Violence happening nearby,Safety,High
+Dirty streets issue,Sanitation,Medium
+Potholes on road,Roads,Medium
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,Low
+Garbage not collected,Sanitation,Medium
+Traffic congestion due to road work,Roads,Low
+Potholes on road,Roads,Low
+Garbage not collected,Sanitation,Low
+Suspicious activity reported,Safety,High
+Low water pressure issue,Water,Low
+Traffic congestion due to road work,Roads,Medium
+Power outage in area,Electricity,Low
+Voltage fluctuation problem,Electricity,Medium
+Traffic congestion due to road work,Roads,Low
+Power outage in area,Electricity,Low
+Garbage not collected,Sanitation,Medium
+Violence happening nearby,Safety,Medium
+Violence happening nearby,Safety,High
+Water leakage in pipeline,Water,Medium
+Power outage in area,Electricity,Low
+Violence happening nearby,Safety,High
+Suspicious activity reported,Safety,High
+Water leakage in pipeline,Water,Low
+Suspicious activity reported,Safety,Low
+Sewage overflow,Sanitation,High
+Potholes on road,Roads,Medium
+Harassment in street,Safety,Low
+Street light not working,Electricity,Low
+Sewage overflow,Sanitation,High
+Garbage not collected,Sanitation,Low
+Dirty streets issue,Sanitation,Medium
+Road damaged badly,Roads,Low
+Harassment in street,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Low water pressure issue,Water,Medium
+Sewage overflow,Sanitation,High
+Voltage fluctuation problem,Electricity,Low
+Street light not working,Electricity,Low
+Street light not working,Electricity,Medium
+Water leakage in pipeline,Water,Low
+Violence happening nearby,Safety,High
+Water leakage in pipeline,Water,Low
+Street light not working,Electricity,Medium
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,Low
+Low water pressure issue,Water,Medium
+Suspicious activity reported,Safety,High
+Water leakage in pipeline,Water,Medium
+Sewage overflow,Sanitation,Medium
+Potholes on road,Roads,High
+Suspicious activity reported,Safety,Low
+Potholes on road,Roads,Medium
+Voltage fluctuation problem,Electricity,Medium
+Water supply not coming,Water,High
+Water supply not coming,Water,Low
+Sewage overflow,Sanitation,High
+Sewage overflow,Sanitation,Medium
+Potholes on road,Roads,High
+Street light not working,Electricity,High
+Water supply not coming,Water,Low
+Street light not working,Electricity,Medium
+Water supply not coming,Water,Medium
+Dirty streets issue,Sanitation,Low
+Suspicious activity reported,Safety,Low
+Potholes on road,Roads,High
+Dirty streets issue,Sanitation,High
+Dirty streets issue,Sanitation,Low
+Road damaged badly,Roads,Low
+Traffic congestion due to road work,Roads,Low
+Voltage fluctuation problem,Electricity,High
+Power outage in area,Electricity,High
+Power outage in area,Electricity,High
+Water supply not coming,Water,Low
+Dirty streets issue,Sanitation,Medium
+Water supply not coming,Water,High
+Potholes on road,Roads,Low
+Voltage fluctuation problem,Electricity,Low
+Road damaged badly,Roads,Low
+Power outage in area,Electricity,High
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,Low
+Violence happening nearby,Safety,Medium
+Dirty streets issue,Sanitation,Medium
+Harassment in street,Safety,High
+Power outage in area,Electricity,Medium
+Traffic congestion due to road work,Roads,Low
+Traffic congestion due to road work,Roads,High
+Road damaged badly,Roads,High
+Sewage overflow,Sanitation,Medium
+Suspicious activity reported,Safety,Medium
+Road damaged badly,Roads,Low
+Street light not working,Electricity,High
+Harassment in street,Safety,Low
+Power outage in area,Electricity,Low
+Water leakage in pipeline,Water,Medium
+Sewage overflow,Sanitation,High
+Voltage fluctuation problem,Electricity,Low
+Suspicious activity reported,Safety,High
+Street light not working,Electricity,Low
+Water leakage in pipeline,Water,Low
+Water leakage in pipeline,Water,High
+Water leakage in pipeline,Water,Medium
+Street light not working,Electricity,Medium
+Suspicious activity reported,Safety,High
+Voltage fluctuation problem,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Street light not working,Electricity,Medium
+Violence happening nearby,Safety,Medium
+Potholes on road,Roads,Medium
+Voltage fluctuation problem,Electricity,Medium
+Traffic congestion due to road work,Roads,High
+Water leakage in pipeline,Water,Low
+Violence happening nearby,Safety,Medium
+Suspicious activity reported,Safety,High
+Traffic congestion due to road work,Roads,Low
+Sewage overflow,Sanitation,Low
+Potholes on road,Roads,Medium
+Voltage fluctuation problem,Electricity,Low
+Street light not working,Electricity,Low
+Suspicious activity reported,Safety,High
+Street light not working,Electricity,Low
+Violence happening nearby,Safety,Medium
+Power outage in area,Electricity,Medium
+Harassment in street,Safety,High
+Violence happening nearby,Safety,Medium
+Sewage overflow,Sanitation,High
+Garbage not collected,Sanitation,High
+Harassment in street,Safety,Low
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,Low
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,Low
+Water leakage in pipeline,Water,High
+Low water pressure issue,Water,High
+Suspicious activity reported,Safety,High
+Violence happening nearby,Safety,High
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,Low
+Road damaged badly,Roads,Medium
+Water supply not coming,Water,Low
+Road damaged badly,Roads,Medium
+Traffic congestion due to road work,Roads,Low
+Low water pressure issue,Water,Low
+Water supply not coming,Water,High
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,High
+Harassment in street,Safety,High
+Low water pressure issue,Water,High
+Water supply not coming,Water,High
+Water supply not coming,Water,High
+Low water pressure issue,Water,High
+Voltage fluctuation problem,Electricity,High
+Road damaged badly,Roads,High
+Garbage not collected,Sanitation,High
+Potholes on road,Roads,High
+Harassment in street,Safety,Medium
+Dirty streets issue,Sanitation,High
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,High
+Dirty streets issue,Sanitation,Medium
+Suspicious activity reported,Safety,Low
+Suspicious activity reported,Safety,Low
+Violence happening nearby,Safety,High
+Voltage fluctuation problem,Electricity,High
+Street light not working,Electricity,Medium
+Street light not working,Electricity,Low
+Road damaged badly,Roads,Medium
+Harassment in street,Safety,Medium
+Violence happening nearby,Safety,Medium
+Traffic congestion due to road work,Roads,High
+Water supply not coming,Water,Medium
+Water leakage in pipeline,Water,Medium
+Low water pressure issue,Water,Medium
+Water supply not coming,Water,Medium
+Harassment in street,Safety,Medium
+Power outage in area,Electricity,Low
+Water supply not coming,Water,High
+Potholes on road,Roads,Low
+Water leakage in pipeline,Water,Low
+Traffic congestion due to road work,Roads,Medium
+Suspicious activity reported,Safety,High
+Voltage fluctuation problem,Electricity,High
+Suspicious activity reported,Safety,Medium
+Voltage fluctuation problem,Electricity,High
+Garbage not collected,Sanitation,Low
+Road damaged badly,Roads,High
+Potholes on road,Roads,Low
+Suspicious activity reported,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Road damaged badly,Roads,Low
+Road damaged badly,Roads,Low
+Voltage fluctuation problem,Electricity,Medium
+Traffic congestion due to road work,Roads,Medium
+Suspicious activity reported,Safety,High
+Garbage not collected,Sanitation,Low
+Traffic congestion due to road work,Roads,High
+Sewage overflow,Sanitation,High
+Sewage overflow,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,High
+Power outage in area,Electricity,Medium
+Road damaged badly,Roads,High
+Potholes on road,Roads,High
+Water supply not coming,Water,High
+Traffic congestion due to road work,Roads,High
+Street light not working,Electricity,Medium
+Garbage not collected,Sanitation,High
+Road damaged badly,Roads,Medium
+Potholes on road,Roads,High
+Dirty streets issue,Sanitation,Medium
+Water leakage in pipeline,Water,Medium
+Traffic congestion due to road work,Roads,Low
+Street light not working,Electricity,High
+Traffic congestion due to road work,Roads,High
+Voltage fluctuation problem,Electricity,High
+Low water pressure issue,Water,Medium
+Suspicious activity reported,Safety,Medium
+Water leakage in pipeline,Water,High
+Street light not working,Electricity,Low
+Suspicious activity reported,Safety,Low
+Street light not working,Electricity,High
+Street light not working,Electricity,High
+Road damaged badly,Roads,High
+Voltage fluctuation problem,Electricity,High
+Voltage fluctuation problem,Electricity,Medium
+Street light not working,Electricity,Low
+Harassment in street,Safety,Medium
+Power outage in area,Electricity,Low
+Water leakage in pipeline,Water,Medium
+Sewage overflow,Sanitation,Low
+Harassment in street,Safety,Low
+Sewage overflow,Sanitation,Low
+Sewage overflow,Sanitation,Low
+Traffic congestion due to road work,Roads,Medium
+Potholes on road,Roads,Low
+Harassment in street,Safety,High
+Voltage fluctuation problem,Electricity,Medium
+Water leakage in pipeline,Water,Low
+Garbage not collected,Sanitation,High
+Suspicious activity reported,Safety,High
+Road damaged badly,Roads,Low
+Garbage not collected,Sanitation,Medium
+Garbage not collected,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Medium
+Potholes on road,Roads,Low
+Potholes on road,Roads,Low
+Potholes on road,Roads,Medium
+Power outage in area,Electricity,High
+Harassment in street,Safety,Low
+Dirty streets issue,Sanitation,Medium
+Water supply not coming,Water,Low
+Sewage overflow,Sanitation,High
+Water supply not coming,Water,Low
+Harassment in street,Safety,High
+Low water pressure issue,Water,Medium
+Violence happening nearby,Safety,High
+Harassment in street,Safety,High
+Dirty streets issue,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Medium
+Dirty streets issue,Sanitation,High
+Harassment in street,Safety,Low
+Potholes on road,Roads,High
+Street light not working,Electricity,High
+Garbage not collected,Sanitation,Low
+Dirty streets issue,Sanitation,Low
+Low water pressure issue,Water,Low
+Violence happening nearby,Safety,Low
+Sewage overflow,Sanitation,Low
+Sewage overflow,Sanitation,Low
+Low water pressure issue,Water,Low
+Road damaged badly,Roads,Low
+Voltage fluctuation problem,Electricity,High
+Sewage overflow,Sanitation,Low
+Power outage in area,Electricity,High
+Voltage fluctuation problem,Electricity,Medium
+Traffic congestion due to road work,Roads,Medium
+Power outage in area,Electricity,Low
+Sewage overflow,Sanitation,Medium
+Sewage overflow,Sanitation,Medium
+Road damaged badly,Roads,High
+Potholes on road,Roads,Low
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Traffic congestion due to road work,Roads,High
+Garbage not collected,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Traffic congestion due to road work,Roads,High
+Suspicious activity reported,Safety,Medium
+Garbage not collected,Sanitation,High
+Street light not working,Electricity,Medium
+Power outage in area,Electricity,High
+Garbage not collected,Sanitation,Low
+Potholes on road,Roads,Medium
+Suspicious activity reported,Safety,Low
+Sewage overflow,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Low
+Water leakage in pipeline,Water,Low
+Water leakage in pipeline,Water,Medium
+Water leakage in pipeline,Water,Low
+Garbage not collected,Sanitation,Low
+Sewage overflow,Sanitation,Low
+Water leakage in pipeline,Water,High
+Potholes on road,Roads,High
+Road damaged badly,Roads,High
+Violence happening nearby,Safety,Medium
+Garbage not collected,Sanitation,High
+Dirty streets issue,Sanitation,Medium
+Potholes on road,Roads,Medium
+Violence happening nearby,Safety,Medium
+Potholes on road,Roads,Low
+Dirty streets issue,Sanitation,Medium
+Harassment in street,Safety,Low
+Dirty streets issue,Sanitation,Low
+Potholes on road,Roads,High
+Voltage fluctuation problem,Electricity,High
+Sewage overflow,Sanitation,High
+Dirty streets issue,Sanitation,Medium
+Suspicious activity reported,Safety,Low
+Power outage in area,Electricity,Medium
+Low water pressure issue,Water,High
+Low water pressure issue,Water,High
+Harassment in street,Safety,High
+Suspicious activity reported,Safety,Low
+Violence happening nearby,Safety,Low
+Sewage overflow,Sanitation,Low
+Harassment in street,Safety,Medium
+Voltage fluctuation problem,Electricity,Low
+Potholes on road,Roads,Medium
+Power outage in area,Electricity,Low
+Voltage fluctuation problem,Electricity,High
+Harassment in street,Safety,Low
+Dirty streets issue,Sanitation,High
+Low water pressure issue,Water,Low
+Street light not working,Electricity,High
+Garbage not collected,Sanitation,Medium
+Potholes on road,Roads,High
+Dirty streets issue,Sanitation,Medium
+Harassment in street,Safety,Low
+Sewage overflow,Sanitation,Medium
+Harassment in street,Safety,High
+Street light not working,Electricity,Low
+Suspicious activity reported,Safety,High
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,Medium
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Sewage overflow,Sanitation,Low
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,High
+Traffic congestion due to road work,Roads,High
+Sewage overflow,Sanitation,Low
+Harassment in street,Safety,High
+Power outage in area,Electricity,Low
+Power outage in area,Electricity,Low
+Low water pressure issue,Water,Low
+Dirty streets issue,Sanitation,Low
+Violence happening nearby,Safety,Medium
+Suspicious activity reported,Safety,Medium
+Sewage overflow,Sanitation,High
+Power outage in area,Electricity,Low
+Road damaged badly,Roads,Medium
+Water supply not coming,Water,Low
+Road damaged badly,Roads,Medium
+Violence happening nearby,Safety,High
+Street light not working,Electricity,Low
+Sewage overflow,Sanitation,Medium
+Power outage in area,Electricity,Medium
+Violence happening nearby,Safety,Low
+Low water pressure issue,Water,Medium
+Garbage not collected,Sanitation,Low
+Voltage fluctuation problem,Electricity,High
+Street light not working,Electricity,High
+Water leakage in pipeline,Water,Low
+Harassment in street,Safety,Low
+Power outage in area,Electricity,Medium
+Street light not working,Electricity,Medium
+Street light not working,Electricity,Medium
+Dirty streets issue,Sanitation,Low
+Water leakage in pipeline,Water,Low
+Garbage not collected,Sanitation,Medium
+Dirty streets issue,Sanitation,Medium
+Sewage overflow,Sanitation,Low
+Power outage in area,Electricity,High
+Voltage fluctuation problem,Electricity,High
+Potholes on road,Roads,Low
+Power outage in area,Electricity,High
+Garbage not collected,Sanitation,Low
+Sewage overflow,Sanitation,Low
+Voltage fluctuation problem,Electricity,High
+Road damaged badly,Roads,Low
+Voltage fluctuation problem,Electricity,High
+Power outage in area,Electricity,High
+Road damaged badly,Roads,High
+Traffic congestion due to road work,Roads,Medium
+Harassment in street,Safety,Medium
+Garbage not collected,Sanitation,High
+Violence happening nearby,Safety,Low
+Violence happening nearby,Safety,Medium
+Water supply not coming,Water,Low
+Violence happening nearby,Safety,Medium
+Potholes on road,Roads,Medium
+Potholes on road,Roads,High
+Harassment in street,Safety,Low
+Suspicious activity reported,Safety,Medium
+Power outage in area,Electricity,Medium
+Dirty streets issue,Sanitation,Low
+Sewage overflow,Sanitation,Medium
+Street light not working,Electricity,Low
+Harassment in street,Safety,Low
+Garbage not collected,Sanitation,Medium
+Garbage not collected,Sanitation,High
+Water leakage in pipeline,Water,Medium
+Potholes on road,Roads,High
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,Low
+Voltage fluctuation problem,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,Low
+Road damaged badly,Roads,High
+Street light not working,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Dirty streets issue,Sanitation,High
+Power outage in area,Electricity,High
+Traffic congestion due to road work,Roads,Medium
+Garbage not collected,Sanitation,High
+Water leakage in pipeline,Water,High
+Dirty streets issue,Sanitation,Medium
+Suspicious activity reported,Safety,Low
+Street light not working,Electricity,Medium
+Garbage not collected,Sanitation,Low
+Violence happening nearby,Safety,Medium
+Dirty streets issue,Sanitation,Low
+Suspicious activity reported,Safety,Low
+Street light not working,Electricity,High
+Harassment in street,Safety,High
+Power outage in area,Electricity,Low
+Suspicious activity reported,Safety,High
+Power outage in area,Electricity,High
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,Low
+Suspicious activity reported,Safety,Medium
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,Medium
+Street light not working,Electricity,Medium
+Potholes on road,Roads,Medium
+Water leakage in pipeline,Water,High
+Dirty streets issue,Sanitation,Low
+Harassment in street,Safety,Low
+Dirty streets issue,Sanitation,Low
+Garbage not collected,Sanitation,Low
+Water leakage in pipeline,Water,High
+Potholes on road,Roads,Low
+Voltage fluctuation problem,Electricity,Medium
+Voltage fluctuation problem,Electricity,Medium
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,Low
+Violence happening nearby,Safety,Medium
+Low water pressure issue,Water,High
+Garbage not collected,Sanitation,Medium
+Suspicious activity reported,Safety,High
+Traffic congestion due to road work,Roads,High
+Garbage not collected,Sanitation,High
+Road damaged badly,Roads,Medium
+Voltage fluctuation problem,Electricity,Medium
+Traffic congestion due to road work,Roads,Low
+Road damaged badly,Roads,Low
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,Low
+Harassment in street,Safety,Low
+Sewage overflow,Sanitation,High
+Dirty streets issue,Sanitation,Medium
+Water supply not coming,Water,Low
+Sewage overflow,Sanitation,Low
+Potholes on road,Roads,High
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,Low
+Dirty streets issue,Sanitation,Medium
+Street light not working,Electricity,Low
+Voltage fluctuation problem,Electricity,Low
+Harassment in street,Safety,Low
+Road damaged badly,Roads,High
+Potholes on road,Roads,Medium
+Traffic congestion due to road work,Roads,Low
+Harassment in street,Safety,High
+Water leakage in pipeline,Water,High
+Water leakage in pipeline,Water,High
+Water supply not coming,Water,Low
+Harassment in street,Safety,Low
+Power outage in area,Electricity,High
+Sewage overflow,Sanitation,Medium
+Suspicious activity reported,Safety,Low
+Voltage fluctuation problem,Electricity,Medium
+Violence happening nearby,Safety,Medium
+Water supply not coming,Water,Low
+Traffic congestion due to road work,Roads,High
+Violence happening nearby,Safety,Low
+Traffic congestion due to road work,Roads,Medium
+Harassment in street,Safety,High
+Voltage fluctuation problem,Electricity,Medium
+Harassment in street,Safety,Low
+Violence happening nearby,Safety,Medium
+Harassment in street,Safety,Low
+Low water pressure issue,Water,Medium
+Violence happening nearby,Safety,Medium
+Garbage not collected,Sanitation,Medium
+Water supply not coming,Water,Medium
+Harassment in street,Safety,High
+Potholes on road,Roads,Medium
+Street light not working,Electricity,Low
+Low water pressure issue,Water,Medium
+Low water pressure issue,Water,High
+Sewage overflow,Sanitation,Low
+Low water pressure issue,Water,Low
+Traffic congestion due to road work,Roads,Medium
+Dirty streets issue,Sanitation,Medium
+Low water pressure issue,Water,Medium
+Suspicious activity reported,Safety,Low
+Street light not working,Electricity,High
+Low water pressure issue,Water,Medium
+Street light not working,Electricity,High
+Water supply not coming,Water,Low
+Violence happening nearby,Safety,Medium
+Street light not working,Electricity,Medium
+Voltage fluctuation problem,Electricity,High
+Harassment in street,Safety,Medium
+Water leakage in pipeline,Water,High
+Harassment in street,Safety,Medium
+Violence happening nearby,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Voltage fluctuation problem,Electricity,Low
+Sewage overflow,Sanitation,Low
+Harassment in street,Safety,Medium
+Water supply not coming,Water,High
+Street light not working,Electricity,High
+Garbage not collected,Sanitation,Medium
+Dirty streets issue,Sanitation,High
+Suspicious activity reported,Safety,Low
+Sewage overflow,Sanitation,Low
+Garbage not collected,Sanitation,Medium
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,Medium
+Voltage fluctuation problem,Electricity,Low
+Garbage not collected,Sanitation,High
+Low water pressure issue,Water,Low
+Low water pressure issue,Water,Low
+Low water pressure issue,Water,High
+Road damaged badly,Roads,Low
+Water leakage in pipeline,Water,Medium
+Road damaged badly,Roads,Low
+Water supply not coming,Water,Medium
+Traffic congestion due to road work,Roads,Low
+Suspicious activity reported,Safety,High
+Water supply not coming,Water,Low
+Water leakage in pipeline,Water,Medium
+Potholes on road,Roads,Low
+Sewage overflow,Sanitation,Low
+Garbage not collected,Sanitation,High
+Harassment in street,Safety,High
+Low water pressure issue,Water,Low
+Sewage overflow,Sanitation,Low
+Garbage not collected,Sanitation,Low
+Sewage overflow,Sanitation,Low
+Violence happening nearby,Safety,High
+Street light not working,Electricity,High
+Dirty streets issue,Sanitation,Medium
+Water leakage in pipeline,Water,High
+Road damaged badly,Roads,Low
+Harassment in street,Safety,Low
+Traffic congestion due to road work,Roads,Medium
+Power outage in area,Electricity,Medium
+Water supply not coming,Water,Low
+Low water pressure issue,Water,High
+Dirty streets issue,Sanitation,Low
+Garbage not collected,Sanitation,High
+Low water pressure issue,Water,Low
+Water supply not coming,Water,Medium
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,Medium
+Sewage overflow,Sanitation,High
+Sewage overflow,Sanitation,Medium
+Suspicious activity reported,Safety,High
+Water supply not coming,Water,High
+Traffic congestion due to road work,Roads,Low
+Voltage fluctuation problem,Electricity,Medium
+Potholes on road,Roads,Medium
+Traffic congestion due to road work,Roads,High
+Power outage in area,Electricity,High
+Dirty streets issue,Sanitation,High
+Water supply not coming,Water,High
+Garbage not collected,Sanitation,Low
+Power outage in area,Electricity,Low
+Low water pressure issue,Water,High
+Harassment in street,Safety,Low
+Sewage overflow,Sanitation,High
+Violence happening nearby,Safety,Medium
+Low water pressure issue,Water,Medium
+Suspicious activity reported,Safety,Medium
+Road damaged badly,Roads,High
+Traffic congestion due to road work,Roads,High
+Voltage fluctuation problem,Electricity,Medium
+Harassment in street,Safety,Low
+Voltage fluctuation problem,Electricity,Low
+Street light not working,Electricity,High
+Road damaged badly,Roads,Medium
+Water leakage in pipeline,Water,Medium
+Road damaged badly,Roads,High
+Street light not working,Electricity,Low
+Traffic congestion due to road work,Roads,Low
+Potholes on road,Roads,Medium
+Potholes on road,Roads,High
+Potholes on road,Roads,Medium
+Garbage not collected,Sanitation,Low
+Power outage in area,Electricity,High
+Violence happening nearby,Safety,Medium
+Garbage not collected,Sanitation,Low
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,Low
+Sewage overflow,Sanitation,Low
+Traffic congestion due to road work,Roads,Low
+Potholes on road,Roads,Medium
+Dirty streets issue,Sanitation,High
+Road damaged badly,Roads,Low
+Low water pressure issue,Water,Medium
+Street light not working,Electricity,Low
+Street light not working,Electricity,Low
+Water supply not coming,Water,Low
+Voltage fluctuation problem,Electricity,Low
+Low water pressure issue,Water,High
+Harassment in street,Safety,Low
+Potholes on road,Roads,Low
+Street light not working,Electricity,Low
+Harassment in street,Safety,High
+Sewage overflow,Sanitation,Low
+Garbage not collected,Sanitation,Low
+Harassment in street,Safety,High
+Low water pressure issue,Water,Low
+Water supply not coming,Water,Medium
+Power outage in area,Electricity,Medium
+Water supply not coming,Water,Low
+Dirty streets issue,Sanitation,Low
+Sewage overflow,Sanitation,High
+Violence happening nearby,Safety,High
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,Low
+Harassment in street,Safety,Medium
+Harassment in street,Safety,Medium
+Water supply not coming,Water,Medium
+Sewage overflow,Sanitation,Medium
+Suspicious activity reported,Safety,Low
+Harassment in street,Safety,High
+Voltage fluctuation problem,Electricity,Medium
+Sewage overflow,Sanitation,Medium
+Dirty streets issue,Sanitation,Low
+Street light not working,Electricity,Medium
+Dirty streets issue,Sanitation,Low
+Traffic congestion due to road work,Roads,High
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,Medium
+Violence happening nearby,Safety,Low
+Potholes on road,Roads,Medium
+Suspicious activity reported,Safety,High
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,Low
+Traffic congestion due to road work,Roads,High
+Low water pressure issue,Water,Medium
+Violence happening nearby,Safety,Medium
+Potholes on road,Roads,High
+Power outage in area,Electricity,High
+Water leakage in pipeline,Water,High
+Harassment in street,Safety,High
+Power outage in area,Electricity,Low
+Sewage overflow,Sanitation,Medium
+Power outage in area,Electricity,Medium
+Potholes on road,Roads,Low
+Traffic congestion due to road work,Roads,Low
+Voltage fluctuation problem,Electricity,Medium
+Garbage not collected,Sanitation,High
+Sewage overflow,Sanitation,Medium
+Dirty streets issue,Sanitation,Low
+Road damaged badly,Roads,High
+Power outage in area,Electricity,Medium
+Sewage overflow,Sanitation,High
+Voltage fluctuation problem,Electricity,Medium
+Street light not working,Electricity,High
+Sewage overflow,Sanitation,High
+Water leakage in pipeline,Water,High
+Power outage in area,Electricity,High
+Road damaged badly,Roads,Low
+Potholes on road,Roads,High
+Traffic congestion due to road work,Roads,Low
+Dirty streets issue,Sanitation,High
+Violence happening nearby,Safety,Medium
+Sewage overflow,Sanitation,High
+Water supply not coming,Water,Medium
+Street light not working,Electricity,Low
+Street light not working,Electricity,High
+Power outage in area,Electricity,Low
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,Low
+Dirty streets issue,Sanitation,Low
+Violence happening nearby,Safety,Low
+Garbage not collected,Sanitation,High
+Road damaged badly,Roads,High
+Potholes on road,Roads,Low
+Power outage in area,Electricity,High
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,High
+Road damaged badly,Roads,Medium
+Traffic congestion due to road work,Roads,Medium
+Dirty streets issue,Sanitation,High
+Street light not working,Electricity,Low
+Low water pressure issue,Water,Medium
+Voltage fluctuation problem,Electricity,Low
+Garbage not collected,Sanitation,Medium
+Harassment in street,Safety,High
+Suspicious activity reported,Safety,High
+Harassment in street,Safety,Low
+Traffic congestion due to road work,Roads,High
+Low water pressure issue,Water,Medium
+Suspicious activity reported,Safety,Low
+Road damaged badly,Roads,Low
+Water leakage in pipeline,Water,Low
+Suspicious activity reported,Safety,High
+Water supply not coming,Water,High
+Sewage overflow,Sanitation,Medium
+Road damaged badly,Roads,Low
+Garbage not collected,Sanitation,High
+Water leakage in pipeline,Water,Medium
+Road damaged badly,Roads,Low
+Low water pressure issue,Water,High
+Suspicious activity reported,Safety,Low
+Sewage overflow,Sanitation,Medium
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,High
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,High
+Power outage in area,Electricity,Medium
+Voltage fluctuation problem,Electricity,Low
+Water supply not coming,Water,Low
+Violence happening nearby,Safety,Low
+Power outage in area,Electricity,Low
+Voltage fluctuation problem,Electricity,High
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,Low
+Voltage fluctuation problem,Electricity,Low
+Low water pressure issue,Water,Medium
+Street light not working,Electricity,Low
+Sewage overflow,Sanitation,High
+Sewage overflow,Sanitation,Medium
+Street light not working,Electricity,Low
+Road damaged badly,Roads,Medium
+Water leakage in pipeline,Water,Low
+Violence happening nearby,Safety,Low
+Water leakage in pipeline,Water,Low
+Harassment in street,Safety,Medium
+Low water pressure issue,Water,Medium
+Dirty streets issue,Sanitation,Low
+Garbage not collected,Sanitation,Low
+Power outage in area,Electricity,Medium
+Sewage overflow,Sanitation,High
+Street light not working,Electricity,High
+Street light not working,Electricity,Medium
+Garbage not collected,Sanitation,Medium
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,High
+Power outage in area,Electricity,Medium
+Voltage fluctuation problem,Electricity,Low
+Power outage in area,Electricity,Low
+Harassment in street,Safety,Low
+Harassment in street,Safety,Medium
+Low water pressure issue,Water,Low
+Suspicious activity reported,Safety,High
+Low water pressure issue,Water,High
+Harassment in street,Safety,Medium
+Low water pressure issue,Water,High
+Water supply not coming,Water,High
+Sewage overflow,Sanitation,Low
+Power outage in area,Electricity,Low
+Potholes on road,Roads,Medium
+Street light not working,Electricity,Low
+Harassment in street,Safety,Medium
+Harassment in street,Safety,High
+Harassment in street,Safety,High
+Water leakage in pipeline,Water,Low
+Potholes on road,Roads,High
+Road damaged badly,Roads,Medium
+Dirty streets issue,Sanitation,Low
+Sewage overflow,Sanitation,Medium
+Harassment in street,Safety,High
+Water supply not coming,Water,Medium
+Water supply not coming,Water,Low
+Dirty streets issue,Sanitation,High
+Harassment in street,Safety,High
+Low water pressure issue,Water,Medium
+Violence happening nearby,Safety,High
+Dirty streets issue,Sanitation,High
+Harassment in street,Safety,High
+Violence happening nearby,Safety,Medium
+Suspicious activity reported,Safety,Medium
+Water supply not coming,Water,High
+Potholes on road,Roads,High
+Violence happening nearby,Safety,High
+Dirty streets issue,Sanitation,High
+Violence happening nearby,Safety,Medium
+Harassment in street,Safety,High
+Suspicious activity reported,Safety,Low
+Power outage in area,Electricity,Low
+Power outage in area,Electricity,Low
+Dirty streets issue,Sanitation,Medium
+Dirty streets issue,Sanitation,High
+Water supply not coming,Water,Medium
+Traffic congestion due to road work,Roads,Low
+Water supply not coming,Water,Low
+Harassment in street,Safety,Low
+Water supply not coming,Water,Low
+Road damaged badly,Roads,Medium
+Suspicious activity reported,Safety,High
+Street light not working,Electricity,Medium
+Road damaged badly,Roads,Medium
+Garbage not collected,Sanitation,Low
+Potholes on road,Roads,Medium
+Water supply not coming,Water,Low
+Low water pressure issue,Water,High
+Street light not working,Electricity,Low
+Power outage in area,Electricity,Low
+Street light not working,Electricity,High
+Dirty streets issue,Sanitation,High
+Sewage overflow,Sanitation,Medium
+Voltage fluctuation problem,Electricity,Low
+Sewage overflow,Sanitation,High
+Dirty streets issue,Sanitation,High
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,Medium
+Harassment in street,Safety,Medium
+Street light not working,Electricity,Medium
+Low water pressure issue,Water,Medium
+Sewage overflow,Sanitation,High
+Power outage in area,Electricity,Low
+Traffic congestion due to road work,Roads,Low
+Water leakage in pipeline,Water,Low
+Harassment in street,Safety,Medium
+Road damaged badly,Roads,High
+Power outage in area,Electricity,Low
+Road damaged badly,Roads,High
+Street light not working,Electricity,High
+Water supply not coming,Water,Medium
+Traffic congestion due to road work,Roads,Medium
+Suspicious activity reported,Safety,Low
+Low water pressure issue,Water,Low
+Traffic congestion due to road work,Roads,Low
+Road damaged badly,Roads,Low
+Suspicious activity reported,Safety,Low
+Voltage fluctuation problem,Electricity,High
+Water supply not coming,Water,High
+Violence happening nearby,Safety,Low
+Low water pressure issue,Water,Medium
+Suspicious activity reported,Safety,Low
+Water supply not coming,Water,Low
+Water leakage in pipeline,Water,Medium
+Suspicious activity reported,Safety,Medium
+Power outage in area,Electricity,Medium
+Low water pressure issue,Water,High
+Water supply not coming,Water,High
+Sewage overflow,Sanitation,High
+Street light not working,Electricity,High
+Traffic congestion due to road work,Roads,Medium
+Sewage overflow,Sanitation,Medium
+Violence happening nearby,Safety,High
+Water leakage in pipeline,Water,Low
+Suspicious activity reported,Safety,Low
+Harassment in street,Safety,High
+Violence happening nearby,Safety,High
+Harassment in street,Safety,Low
+Traffic congestion due to road work,Roads,Low
+Violence happening nearby,Safety,Medium
+Potholes on road,Roads,Low
+Voltage fluctuation problem,Electricity,Low
+Potholes on road,Roads,High
+Water supply not coming,Water,High
+Suspicious activity reported,Safety,Low
+Violence happening nearby,Safety,High
+Violence happening nearby,Safety,High
+Sewage overflow,Sanitation,Medium
+Road damaged badly,Roads,High
+Power outage in area,Electricity,Medium
+Harassment in street,Safety,Medium
+Suspicious activity reported,Safety,High
+Water supply not coming,Water,Low
+Street light not working,Electricity,Medium
+Sewage overflow,Sanitation,Low
+Road damaged badly,Roads,Medium
+Water leakage in pipeline,Water,High
+Sewage overflow,Sanitation,Low
+Power outage in area,Electricity,Medium
+Street light not working,Electricity,High
+Water leakage in pipeline,Water,Low
+Sewage overflow,Sanitation,High
+Potholes on road,Roads,High
+Garbage not collected,Sanitation,Low
+Street light not working,Electricity,Low
+Violence happening nearby,Safety,Low
+Dirty streets issue,Sanitation,High
+Suspicious activity reported,Safety,Low
+Garbage not collected,Sanitation,Medium
+Power outage in area,Electricity,Low
+Garbage not collected,Sanitation,High
+Garbage not collected,Sanitation,Medium
+Traffic congestion due to road work,Roads,High
+Power outage in area,Electricity,Medium
+Traffic congestion due to road work,Roads,Medium
+Suspicious activity reported,Safety,Medium
+Traffic congestion due to road work,Roads,Low
+Low water pressure issue,Water,Medium
+Road damaged badly,Roads,High
+Garbage not collected,Sanitation,Low
+Dirty streets issue,Sanitation,Low
+Power outage in area,Electricity,Medium
+Water supply not coming,Water,Medium
+Sewage overflow,Sanitation,Medium
+Garbage not collected,Sanitation,Low
+Garbage not collected,Sanitation,Medium
+Harassment in street,Safety,High
+Water leakage in pipeline,Water,Medium
+Garbage not collected,Sanitation,High
+Suspicious activity reported,Safety,Medium
+Dirty streets issue,Sanitation,High
+Street light not working,Electricity,High
+Violence happening nearby,Safety,High
+Water leakage in pipeline,Water,Medium
+Potholes on road,Roads,High
+Potholes on road,Roads,Medium
+Voltage fluctuation problem,Electricity,Low
+Garbage not collected,Sanitation,Medium
+Sewage overflow,Sanitation,High
+Power outage in area,Electricity,Low
+Voltage fluctuation problem,Electricity,Medium
+Street light not working,Electricity,Medium
+Water leakage in pipeline,Water,Low
+Water supply not coming,Water,Medium
+Garbage not collected,Sanitation,High
+Voltage fluctuation problem,Electricity,Low
+Garbage not collected,Sanitation,Low
+Dirty streets issue,Sanitation,High
+Sewage overflow,Sanitation,High
+Power outage in area,Electricity,High
+Suspicious activity reported,Safety,High
+Traffic congestion due to road work,Roads,Low
+Voltage fluctuation problem,Electricity,High
+Sewage overflow,Sanitation,High
+Street light not working,Electricity,High
+Suspicious activity reported,Safety,High
+Dirty streets issue,Sanitation,Medium
+Sewage overflow,Sanitation,High
+Violence happening nearby,Safety,High
+Power outage in area,Electricity,High
+Garbage not collected,Sanitation,Low
+Water supply not coming,Water,High
+Sewage overflow,Sanitation,Low
+Potholes on road,Roads,Medium
+Traffic congestion due to road work,Roads,Medium
+Water supply not coming,Water,High
+Power outage in area,Electricity,Low
+Voltage fluctuation problem,Electricity,Medium
+Traffic congestion due to road work,Roads,High
+Power outage in area,Electricity,Low
+Potholes on road,Roads,Low
+Potholes on road,Roads,Medium
+Harassment in street,Safety,Low
+Power outage in area,Electricity,Low
+Sewage overflow,Sanitation,High
+Sewage overflow,Sanitation,High
+Sewage overflow,Sanitation,High
+Road damaged badly,Roads,High
+Road damaged badly,Roads,Medium
+Water supply not coming,Water,Low
+Street light not working,Electricity,Low
+Dirty streets issue,Sanitation,Low
+Harassment in street,Safety,Medium
+Road damaged badly,Roads,Low
+Dirty streets issue,Sanitation,High
+Harassment in street,Safety,High
+Potholes on road,Roads,Medium
+Harassment in street,Safety,Low
+Water supply not coming,Water,Low
+Water supply not coming,Water,Low
+Road damaged badly,Roads,High
+Potholes on road,Roads,Low
+Road damaged badly,Roads,Medium
+Water supply not coming,Water,Medium
+Voltage fluctuation problem,Electricity,Medium
+Sewage overflow,Sanitation,High
+Water leakage in pipeline,Water,Low
+Road damaged badly,Roads,High
+Dirty streets issue,Sanitation,Low
+Dirty streets issue,Sanitation,Medium
+Street light not working,Electricity,Low
+Water supply not coming,Water,Medium
+Power outage in area,Electricity,High
+Violence happening nearby,Safety,Low
+Garbage not collected,Sanitation,Low
+Low water pressure issue,Water,Low
+Street light not working,Electricity,Low
+Low water pressure issue,Water,High
+Dirty streets issue,Sanitation,Low
+Road damaged badly,Roads,Low
+Violence happening nearby,Safety,High
+Harassment in street,Safety,Low
+Sewage overflow,Sanitation,Medium
+Road damaged badly,Roads,Medium
+Harassment in street,Safety,Low
+Violence happening nearby,Safety,Medium
+Potholes on road,Roads,Medium
